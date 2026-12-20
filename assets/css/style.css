@@ -1024,3 +1024,10 @@ html.menu-open .site-header .brand__logo--dark { display: none; }
   .card:hover .card__arrow i:first-child { transform: none; transition-delay: 0s; }
   .card:hover .card__arrow i + i { transform: translateX(-140%); transition-delay: 0s; }
 }
+
+/* O dia fica à frente do nome da parte, na mesma linha */
+.step-part { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+.step-part__nota { margin: 0; }
+
+/* Lembretes: espaço entre a frase e o campo, mesmo quando há poucos lembretes */
+@media (min-width: 961px) { .memo__head > p { margin-bottom: var(--s4); } }
