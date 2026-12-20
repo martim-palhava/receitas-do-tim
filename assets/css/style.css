@@ -1031,3 +1031,6 @@ html.menu-open .site-header .brand__logo--dark { display: none; }
 
 /* Lembretes: espaço entre a frase e o campo, mesmo quando há poucos lembretes */
 @media (min-width: 961px) { .memo__head > p { margin-bottom: var(--s4); } }
+
+/* Palavra-passe da importação online: só aparece quando é precisa */
+.add-senha[hidden] { display: none; }

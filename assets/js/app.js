@@ -4,7 +4,17 @@
 (() => {
   'use strict';
 
-  const R = [...(window.RECEITAS_IMPORTADAS || []), ...(window.RECEITAS || [])];
+  // receitas importadas online ficam aqui até o Vercel publicar a versão nova do site
+  const PEND_KEY = 'receitas-do-tim-pendentes';
+  const pendentes = (() => {
+    try {
+      const ids = new Set((window.RECEITAS_IMPORTADAS || []).map((r) => r.id));
+      const list = (JSON.parse(localStorage.getItem(PEND_KEY)) || []).filter((r) => r && r.id && !ids.has(r.id));
+      localStorage.setItem(PEND_KEY, JSON.stringify(list));
+      return list;
+    } catch (e) { return []; }
+  })();
+  const R = [...pendentes, ...(window.RECEITAS_IMPORTADAS || []), ...(window.RECEITAS || [])];
   const D = window.DICAS || { temperaturas: [], outras: [] };
   const html = document.documentElement;
   const page = document.body.dataset.page;
@@ -485,7 +495,17 @@
     const input = $('#add-url'); const hint = $('#add-hint'); const label = $('#add-go-label'); const go = $('#add-go');
     const msg = $('#add-msg'); const out = $('#add-text'); const box = $('#add-result');
     const HINT = 'Blogs, YouTube, Instagram ou TikTok';
-    let auto = false; let busy = false;
+    let auto = false; let busy = false; let precisaSenha = false;
+    // no site online (Vercel) a importação pede uma palavra-passe, guardada neste aparelho
+    const KEY_KEY = 'receitas-do-tim-chave';
+    const senhaBox = $('#add-senha-box'); const senhaIn = $('#add-senha'); const senhaHint = $('#add-senha-hint');
+    const chave = () => (senhaIn && senhaIn.value.trim()) || localStorage.getItem(KEY_KEY) || '';
+    const pedirSenha = (m) => {
+      if (!senhaBox) return;
+      senhaBox.hidden = false; senhaIn.value = ''; senhaIn.focus();
+      senhaBox.querySelector('.cta__form').classList.add('is-error'); senhaHint.textContent = m;
+    };
+    if (senhaIn) senhaIn.addEventListener('input', () => senhaBox.querySelector('.cta__form').classList.remove('is-error'));
     const pre = new URLSearchParams(location.search).get('url');
     if (pre) input.value = pre;
     const show = (m, code) => { msg.textContent = m; out.textContent = code || ''; out.hidden = !code; box.classList.add('is-on'); };
@@ -521,11 +541,24 @@
       if (vIn) { vIn.closest('.cta__form').classList.remove('is-error'); vHint.textContent = V_HINT; }
       const dest = $('input[name="destino"]:checked').value;
       if (!auto) { copyRequest(video ? `${url} (vídeo: ${video})` : url, dest); return; }
+      if (precisaSenha && !chave()) { pedirSenha('Escreve a palavra-passe para importar.'); return; }
       busy = true; go.disabled = true; label.textContent = 'A ler a receita…'; show('A abrir a página e a ler a receita. Demora uns segundos.');
       try {
-        const res = await fetch('/api/importar', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ url, destino: dest, video }) });
+        const res = await fetch('/api/importar', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ url, destino: dest, video, senha: chave() }) });
         const data = await res.json().catch(() => ({}));
+        if (res.status === 401) {
+          localStorage.removeItem(KEY_KEY); pedirSenha('Palavra-passe errada. Escreve-a outra vez.');
+          busy = false; go.disabled = false; label.textContent = 'Importar receita'; box.classList.remove('is-on');
+          return;
+        }
         if (!res.ok) throw new Error(data.erro || 'Não consegui ler esta receita.');
+        if (senhaIn && senhaIn.value) localStorage.setItem(KEY_KEY, senhaIn.value);
+        if (data.item) {
+          try {
+            const list = (JSON.parse(localStorage.getItem(PEND_KEY)) || []).filter((r) => r.id !== data.item.id);
+            localStorage.setItem(PEND_KEY, JSON.stringify([data.item, ...list]));
+          } catch (e) { /* sem espaço: aparece quando o site atualizar */ }
+        }
         show(data.nova ? `${data.nome} está no caderno. A abrir…` : `${data.nome} já estava no caderno. A abrir…`);
         setTimeout(() => { location.href = `receita.html?id=${encodeURIComponent(data.id)}`; }, 700);
       } catch (err) {
@@ -539,6 +572,8 @@
     fetch('/api/estado', { cache: 'no-store' }).then((r) => (r.ok ? r.json() : null)).then((d) => {
       if (!d || !d.ok) return;
       auto = true; label.textContent = 'Importar receita'; form.classList.add('is-auto');
+      precisaSenha = !!d.senha;
+      if (precisaSenha && !localStorage.getItem(KEY_KEY) && senhaBox) senhaBox.hidden = false;
       if (pre) run(); else input.focus();
     }).catch(() => { /* site aberto sem servidor.py: fica o modo de copiar */ });
   }

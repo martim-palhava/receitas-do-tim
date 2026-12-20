@@ -1,0 +1,5 @@
+{
+  "functions": {
+    "api/importar.py": { "includeFiles": "api/_receitas.py", "maxDuration": 30 }
+  }
+}
