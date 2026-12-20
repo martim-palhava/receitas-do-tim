@@ -110,6 +110,23 @@
     return `<p><strong>${esc(str)}</strong></p>`;
   }
 
+  /* Passos: '# Parte' ou '# Parte | nota' abre uma parte da receita (ex.: toffee, massa, forno).
+     A numeração recomeça em cada parte; o índice guardado conta só os passos. */
+  function stepsHtml(passos, feitos) {
+    let i = 0; let n = 0;
+    return passos.map((p) => {
+      if (typeof p === 'string') {
+        const [t, nota] = p.replace(/^#\s*/, '').split(/\s*\|\s*/);
+        n = 0;
+        return `<li class="step-part"><h3 class="step-part__t">${esc(t)}</h3>${nota ? `<p class="step-part__nota">${esc(nota)}</p>` : ''}</li>`;
+      }
+      const [t, d] = p; const k = i++; n += 1;
+      return `<li class="step${feitos.has(k) ? ' is-done' : ''}">
+                <label><span class="step__n">${n}</span><span class="step__t">${t ? `<strong>${esc(t)}</strong>` : ''}<span>${esc(d)}</span></span>
+                <input type="checkbox" data-step="${k}" ${feitos.has(k) ? 'checked' : ''}><span class="check__box">${CHECK}</span></label></li>`;
+    }).join('');
+  }
+
   /* ---------- Modelos ---------- */
   const checkbox = (id, label) => `<label class="check"><input type="checkbox" data-mark="${esc(id)}"><span class="check__box">${CHECK}</span><span>${label}</span></label>`;
   function card(r) {
@@ -212,9 +229,19 @@
     const list = $('#quero-list'); if (!list) return;
     const moved = $('#moved'); const movedList = $('#moved-list');
     const done = [];
+    // filtros por categoria e procura, como em Já fiz; as categorias acompanham a lista
+    const filt = $('#filtros'); let cat = 'Todas'; let q = '';
+    const drawFiltros = () => {
+      if (!filt) return;
+      const cats = ['Todas', ...new Set(quero().map((r) => r.categoria))];
+      if (!cats.includes(cat)) cat = 'Todas';
+      filt.innerHTML = cats.map((c) => `<button type="button" class="chip" aria-pressed="${c === cat}">${esc(c)}</button>`).join('');
+    };
     const draw = () => {
-      const items = quero();
-      list.innerHTML = items.length ? items.map(queroCard).join('') : '<p class="empty">Já fizeste todas. Guarda outra!</p>';
+      drawFiltros();
+      const all = quero();
+      const items = all.filter((r) => (cat === 'Todas' || r.categoria === cat) && r.nome.toLowerCase().includes(q));
+      list.innerHTML = items.length ? items.map(queroCard).join('') : `<p class="empty">${all.length ? 'Nenhuma receita encontrada.' : 'Já fizeste todas. Guarda outra!'}</p>`;
       movedList.innerHTML = done.map((id) => { const r = byId(id); return `<div class="moved__item"><span>${esc(r.nome)} <span class="muted">· como correu?</span></span>
           <span style="display:flex;gap:8px;flex-wrap:wrap"><a class="pill pill--solid" href="receita.html?id=${esc(id)}">Juntar fotos e lembretes</a><button class="pill" type="button" data-undo="${esc(id)}">Desfazer</button></span></div>`; }).join('');
       moved.classList.toggle('is-on', done.length > 0);
@@ -228,6 +255,12 @@
       else draw();
       toast(`${byId(id).nome} passou para Já fiz`);
     });
+    if (filt) filt.addEventListener('click', (e) => {
+      const b = e.target.closest('.chip'); if (!b) return;
+      cat = b.textContent; draw();
+    });
+    const busca = $('#procurar');
+    if (busca) busca.addEventListener('input', (e) => { q = e.target.value.trim().toLowerCase(); draw(); });
     movedList.addEventListener('click', (e) => {
       const b = e.target.closest('[data-undo]'); if (!b) return;
       undoDone(b.dataset.undo); done.splice(done.indexOf(b.dataset.undo), 1); draw();
@@ -278,9 +311,7 @@
             <div class="r-steps__head"><h2 class="display display--sm">Passo a passo</h2><button class="pill" type="button" id="reset">Recomeçar</button></div>
             <div class="progress"><i id="progress-bar"></i></div>
             <p class="label" id="progress-label" aria-live="polite"></p>
-            <ol id="steps">${r.passos.map(([t, d], i) => `<li class="step${passosFeitos.has(i) ? ' is-done' : ''}">
-                <label><span class="step__n">${i + 1}</span><span class="step__t"><strong>${esc(t)}</strong><span>${esc(d)}</span></span>
-                <input type="checkbox" data-step="${i}" ${passosFeitos.has(i) ? 'checked' : ''}><span class="check__box">${CHECK}</span></label></li>`).join('')}</ol>
+            <ol id="steps">${stepsHtml(r.passos, passosFeitos)}</ol>
             <p class="finish" id="finish">Tudo feito. Bom apetite!</p>
           </div>
         </div>

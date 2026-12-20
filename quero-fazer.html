@@ -43,7 +43,10 @@
       <h1 class="display" data-lines><span class="line"><span>Quero fazer</span></span></h1>
       <p class="lede">Quando fizeres uma, marca Já fiz e ela passa para a outra lista, pronta para fotos e lembretes.</p>
     </div>
-    <div class="page-head__row"><span class="label">Encontraste outra?</span><a class="more" href="adicionar.html"><span>Guardar por link</span></a></div>
+    <div class="page-head__row">
+      <div class="filters" id="filtros" role="group" aria-label="Categorias"></div>
+      <div><label for="procurar" class="sr-only">Procurar receita</label><input class="field search" id="procurar" type="search" placeholder="Procurar receita" autocomplete="off"></div>
+    </div>
   </section>
   <section class="wrap section" style="padding-top:0">
     <div class="cards" id="quero-list"></div>

@@ -74,12 +74,17 @@ window.RECEITAS = [
       'Flor de sal q.b.'
     ],
     passos: [
-      ['Dia 1 · Açúcar com baunilha', 'Pôr o açúcar na taça da batedeira. Se usares as vagens, abre-as ao meio, raspa as sementes e junta-as.'],
-      ['Manteiga queimada', 'Derreter a manteiga (com as vagens) em lume médio até fazer espuma. Juntar o leite em pó e mexer sempre até dourar (~2 min). Baixar o lume e mexer mais ~30 s, até ficar bem tostada. Tirar as vagens e despejar tudo sobre o açúcar.'],
+      '# Massa | Dia 1',
+      ['Açúcar com baunilha', 'Pôr o açúcar na taça da batedeira. Se usares as vagens, abre-as ao meio, raspa as sementes e junta-as.'],
+      ['Derreter a manteiga', 'Derreter a manteiga, com as vagens se as usares, em lume médio até fazer espuma.'],
+      ['Tostar com o leite em pó', 'Juntar o leite em pó e mexer sempre até dourar (~2 min). Baixar o lume e mexer mais ~30 s, até ficar bem tostada.'],
+      ['Juntar ao açúcar', 'Tirar as vagens e despejar tudo sobre o açúcar.'],
       ['Bater 6 minutos', 'Juntar a baunilha, o sal, o fermento, o bicarbonato, o extrato de amêndoa e os ovos. Bater com a vara em velocidade média-alta durante 6 min, raspando a taça uma vez.'],
       ['Farinha e recheio', 'Envolver a farinha com uma espátula. Juntar a macadâmia e o chocolate.'],
-      ['Porcionar', 'Fazer bolas de ~75 g, achatar ligeiramente e pressionar chocolate e macadâmia extra por cima. Tapar e levar ao frigorífico 12 h a 4 dias (ou congelar).'],
-      ['Dia 2 · Forno a 175–180 °C', 'Tabuleiro com papel vegetal, a meio do forno.'],
+      ['Porcionar', 'Fazer bolas de ~75 g, achatar ligeiramente e pressionar chocolate e macadâmia extra por cima.'],
+      ['Frigorífico', 'Tapar e levar ao frigorífico 12 h a 4 dias (ou congelar).'],
+      '# Forno | Dia 2',
+      ['Forno a 175–180 °C', 'Tabuleiro com papel vegetal, a meio do forno.'],
       ['6 de cada vez', 'Polvilhar com flor de sal e cozer 13–15 min, até estarem fofas, rachadas e douradas nas bordas. Massa congelada: +2 min.'],
       ['Arrefecer', 'Passar para uma grelha e repetir com o resto. Não é preciso arrefecer o tabuleiro entre fornadas.']
     ]
@@ -126,16 +131,25 @@ window.RECEITAS = [
       'Flor de sal (Maldon) q.b.'
     ],
     passos: [
-      ['Dia 1 · Caramelizar o toffee', 'Derreter a manteiga, o açúcar mascavado claro e o sal num tacho antiaderente em lume médio, sempre a mexer. Se ficar granulado ou separar, juntar um pouco de água e mexer com força. Cozinhar até 143 °C (10–15 min).'],
+      '# Toffee | Dia 1',
+      ['Derreter', 'Num tacho antiaderente, em lume médio, derreter a manteiga com o açúcar mascavado claro e o sal, sempre a mexer.'],
+      ['Se separar', 'Se ficar granulado ou separar, juntar um pouco de água e mexer com força.'],
+      ['Caramelizar até 143 °C', 'Continuar a cozinhar até chegar aos 143 °C (10–15 min).'],
       ['Congelar', 'Espalhar num tabuleiro com papel vegetal e levar ao congelador ~30 min, até endurecer.'],
-      ['Manteiga queimada', 'Em lume médio-alto, cozinhar a manteiga até ficar castanho-escura e com cheiro a avelã. Tirar do lume.'],
+      '# Manteiga queimada | Dia 1',
+      ['Tostar', 'Em lume médio-alto, cozinhar a manteiga até ficar castanho-escura e com cheiro a avelã. Tirar do lume.'],
       ['Gelo', 'Juntar um cubo de gelo (vai borbulhar), deixar derreter e depois juntar os restantes.'],
+      '# Massa | Dia 1',
       ['Secos', 'Numa taça grande, misturar os dois açúcares, o café, o sal e o bicarbonato.'],
-      ['Juntar', 'Deitar a manteiga sobre os açúcares e mexer (pode parecer separado). Bater os ovos com a baunilha à parte, juntar e mexer até ficar liso e brilhante.'],
+      ['Manteiga', 'Deitar a manteiga sobre os açúcares e mexer. Pode parecer separado.'],
+      ['Ovos', 'Bater os ovos com a baunilha à parte, juntar e mexer até ficar liso e brilhante.'],
       ['Farinha', 'Envolver com uma espátula até não haver farinha seca.'],
-      ['Toffee e chocolate', 'Partir o toffee num saco duplo com um rolo da massa. Envolver o toffee e o chocolate na massa.'],
-      ['Porcionar', 'Fazer bolas grandes com uma colher de gelado. Tapar com película, com um canto aberto, e levar ao frigorífico 36 a 48 h.'],
-      ['Dia 3 · Forno a 160–165 °C', 'Tabuleiros com papel vegetal e bolas com pelo menos 5 cm de distância.'],
+      ['Partir o toffee', 'Partir o toffee num saco duplo com um rolo da massa.'],
+      ['Toffee e chocolate', 'Envolver o toffee e o chocolate na massa.'],
+      ['Porcionar', 'Fazer bolas grandes com uma colher de gelado.'],
+      ['Frigorífico', 'Tapar com película, com um canto aberto, e levar ao frigorífico 36 a 48 h.'],
+      '# Forno | Dia 3',
+      ['Forno a 160–165 °C', 'Tabuleiros com papel vegetal e bolas com pelo menos 5 cm de distância.'],
       ['Cozer 18–20 min', 'Até as bordas estarem douradas e o centro ainda mole.'],
       ['Finalizar', 'Polvilhar logo com flor de sal e deixar arrefecer por completo.']
     ]
@@ -181,12 +195,15 @@ window.RECEITAS = [
       '1 pitada de sal'
     ],
     passos: [
+      '# Bolachas',
       ['Forno a 175–180 °C', 'Pré-aquecer o forno.'],
-      ['Bater', 'Na batedeira, bater a manteiga com o açúcar até ficar fofo e claro. Juntar os ovos e o mel.'],
+      ['Manteiga e açúcar', 'Na batedeira, bater a manteiga com o açúcar até ficar fofo e claro.'],
+      ['Ovos e mel', 'Juntar os ovos e o mel.'],
       ['Secos', 'Juntar a farinha, o bicarbonato, o sal e o gengibre, e misturar até formar uma massa mole.'],
       ['Bolas', 'Fazer bolas um pouco maiores que uma bola de golfe e passá-las por açúcar.'],
       ['Cozer 9–11 min', 'Deixar uns minutos no tabuleiro e passar para uma grelha. Achatam um pouco ao arrefecer.'],
-      ['Cobertura · Misturar', 'Bater tudo até ficar liso e bem espesso. Se estiver espesso demais, juntar leite 1 c. chá de cada vez.'],
+      '# Cobertura de maple syrup',
+      ['Misturar', 'Bater tudo até ficar liso e bem espesso. Se estiver espesso demais, juntar leite 1 c. chá de cada vez.'],
       ['Mergulhar', 'Com as bolachas frias, mergulhar um lado, tirar o excesso e pousar em papel vegetal. Decorar antes de secar.'],
       ['Secar', 'Deixar secar 1–2 h antes de servir.']
     ]
