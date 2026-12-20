@@ -1,0 +1,15 @@
+# Só no teu computador: não vai para o GitHub
+.DS_Store
+.claude/
+copias/
+servidor.py
+Abrir Receitas.command
+*.pdf
+Asset 1.svg
+Asset 2.svg
+Layer_1.svg
+Gemini_Generated_Image_*.svg
+hero-opcoes.html
+dicas-opcoes.html
+dicas-novas.html
+__pycache__/

@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="assets/img/favicon.svg?v=1" type="image/svg+xml">
+<title>Adicionar receita por link — Receitas do Tim</title>
+<meta name="description" content="Envia um link e a receita aparece no site.">
+<script>document.documentElement.classList.add('js');try{if(sessionStorage.getItem('rt-t')){document.documentElement.classList.add('is-entering');sessionStorage.removeItem('rt-t')}}catch(e){}</script>
+<link rel="stylesheet" href="https://unpkg.com/lenis@1.1.13/dist/lenis.css">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="adicionar">
+<a class="skip" href="#conteudo">Saltar para o conteúdo</a>
+<div class="curtain" aria-hidden="true"><span>Receitas do Tim</span></div>
+
+<header class="site-header">
+  <a class="brand" href="index.html" aria-label="Receitas do Tim, início"><img class="brand__logo brand__logo--light" src="assets/img/tim-logo.svg?v=5" alt="" width="1612" height="2091"><img class="brand__logo brand__logo--dark" src="assets/img/tim-logo-linhas.svg?v=1" alt="" width="1687" height="2167"></a>
+  <nav class="nav" aria-label="Principal">
+    <a href="feitas.html">Já fiz</a>
+    <a href="quero-fazer.html">Quero fazer</a>
+    <a href="dicas.html">Dicas</a>
+    <a class="pill" href="adicionar.html" aria-current="page">Adicionar por link</a>
+  </nav>
+  <button class="pill menu-btn" type="button" aria-expanded="false" aria-controls="menu-movel">Menu</button>
+</header>
+<nav class="mobile-menu" id="menu-movel" aria-label="Menu">
+  <div class="mobile-menu__links">
+    <a href="feitas.html"><span class="mm__label">Já fiz</span><span class="mm__hint">O que já saiu da cozinha</span></a>
+    <a href="quero-fazer.html"><span class="mm__label">Quero fazer</span><span class="mm__hint">A lista de espera</span></a>
+    <a href="dicas.html"><span class="mm__label">Dicas</span><span class="mm__hint">Temperaturas e truques</span></a>
+  </div>
+  <div class="mobile-menu__foot">
+    <a class="mobile-menu__cta" href="adicionar.html" aria-current="page">Adicionar por link <span aria-hidden="true">→</span></a>
+    <p>Caderno de cozinha pessoal</p>
+  </div>
+</nav>
+
+<main id="conteudo">
+  <section class="page-head wrap">
+    <div class="page-head__kicker"><a href="index.html">Receitas do Tim</a><span>Nova receita</span></div>
+    <div class="page-head__grid">
+      <h1 class="display" data-lines><span class="line"><span>Manda-me o link</span></span></h1>
+      <p class="lede">Cola o link de uma receita e eu escrevo-a por ti, pronta para o caderno.</p>
+    </div>
+  </section>
+  <section class="wrap section" style="padding-top:0">
+    <div class="cta cta--premium add-panel">
+      <div class="cta__text">
+        <form id="add-form" novalidate>
+          <p class="cta__kicker"><label for="add-url">Link da receita</label></p>
+          <div class="cta__form">
+            <input class="cta__field" id="add-url" type="text" inputmode="url" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Cola aqui o link" required>
+            <button class="cta__go" type="submit" id="add-go"><span id="add-go-label">Copiar pedido</span> <span aria-hidden="true">→</span></button>
+          </div>
+          <p class="cta__sources" id="add-hint">Blogs, YouTube, Instagram ou TikTok</p>
+          <div class="add-video">
+            <p class="cta__kicker"><label for="add-video">Tem vídeo no YouTube?</label> <span class="add-video__opt">Opcional</span></p>
+            <div class="cta__form cta__form--solo"><input class="cta__field" id="add-video" type="text" inputmode="url" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Cola aqui o link do vídeo"></div>
+            <p class="cta__sources" id="add-video-hint">Aparece na receita, ao lado do link original.</p>
+          </div>
+          <fieldset class="seg">
+            <legend>Guardar em</legend>
+            <div class="seg__opts">
+              <label><input type="radio" name="destino" value="Quero fazer" checked><span>Quero fazer</span></label>
+              <label><input type="radio" name="destino" value="Já fiz"><span>Já fiz</span></label>
+            </div>
+          </fieldset>
+        </form>
+        <div class="add-result" id="add-result" aria-live="polite"><p id="add-msg"></p><code id="add-text"></code></div>
+      </div>
+      <div class="media cta__img" aria-hidden="true"><img src="https://images.unsplash.com/photo-1574672280600-4accfa5b6f98?auto=format&fit=crop&w=1200&q=75" alt="" loading="lazy"></div>
+    </div>
+    <div class="how">
+      <div class="how__step" data-fade><p class="how__when">Primeiro</p><h3>Colas o link</h3><p>De um blog de receitas, e escolhes se vai para Quero fazer ou Já fiz.</p></div>
+      <div class="how__step" data-fade><p class="how__when">Depois</p><h3>O site lê a receita</h3><p>Ingredientes, passos, tempos e foto saem da página original, em poucos segundos.</p></div>
+      <div class="how__step" data-fade><p class="how__when">No fim</p><h3>Fica no caderno</h3><p>A receita abre logo, com o link para o original. Vídeos e posts do Instagram ou TikTok mandas-mos no chat.</p></div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="site-footer__top">
+      <p>Um caderno de cozinha, só para mim. O que já fiz, o que quero fazer e o que não posso esquecer.</p>
+      <nav aria-label="Rodapé"><a href="index.html">Início</a><a href="feitas.html">Já fiz</a><a href="quero-fazer.html">Quero fazer</a><a href="dicas.html">Dicas</a><a href="adicionar.html">Adicionar por link</a></nav>
+    </div>
+    <div class="site-footer__row"><span>Receitas do Tim</span><a href="#conteudo">Voltar ao topo ↑</a></div>
+    <p class="site-footer__brand brand-type" aria-hidden="true">Receitas do Tim</p>
+  </div>
+</footer>
+
+<div class="toast" role="status" aria-live="polite"></div>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/receitas-importadas.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

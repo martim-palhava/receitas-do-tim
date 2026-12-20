@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="assets/img/favicon.svg?v=1" type="image/svg+xml">
+<title>Receita — Receitas do Tim</title>
+<meta name="description" content="Receita com passo a passo, lembretes e galeria.">
+<script>document.documentElement.classList.add('js');try{if(sessionStorage.getItem('rt-t')){document.documentElement.classList.add('is-entering');sessionStorage.removeItem('rt-t')}}catch(e){}</script>
+<link rel="stylesheet" href="https://unpkg.com/lenis@1.1.13/dist/lenis.css">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="receita">
+<a class="skip" href="#conteudo">Saltar para o conteúdo</a>
+<div class="curtain" aria-hidden="true"><span>Receitas do Tim</span></div>
+
+<header class="site-header">
+  <a class="brand" href="index.html" aria-label="Receitas do Tim, início"><img class="brand__logo brand__logo--light" src="assets/img/tim-logo.svg?v=5" alt="" width="1612" height="2091"><img class="brand__logo brand__logo--dark" src="assets/img/tim-logo-linhas.svg?v=1" alt="" width="1687" height="2167"></a>
+  <nav class="nav" aria-label="Principal">
+    <a href="feitas.html">Já fiz</a>
+    <a href="quero-fazer.html">Quero fazer</a>
+    <a href="dicas.html">Dicas</a>
+    <a class="pill" href="adicionar.html">Adicionar por link</a>
+  </nav>
+  <button class="pill menu-btn" type="button" aria-expanded="false" aria-controls="menu-movel">Menu</button>
+</header>
+<nav class="mobile-menu" id="menu-movel" aria-label="Menu">
+  <div class="mobile-menu__links">
+    <a href="feitas.html"><span class="mm__label">Já fiz</span><span class="mm__hint">O que já saiu da cozinha</span></a>
+    <a href="quero-fazer.html"><span class="mm__label">Quero fazer</span><span class="mm__hint">A lista de espera</span></a>
+    <a href="dicas.html"><span class="mm__label">Dicas</span><span class="mm__hint">Temperaturas e truques</span></a>
+  </div>
+  <div class="mobile-menu__foot">
+    <a class="mobile-menu__cta" href="adicionar.html">Adicionar por link <span aria-hidden="true">→</span></a>
+    <p>Caderno de cozinha pessoal</p>
+  </div>
+</nav>
+
+<main id="conteudo">
+  <div id="receita"></div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="site-footer__top">
+      <p>Um caderno de cozinha, só para mim. O que já fiz, o que quero fazer e o que não posso esquecer.</p>
+      <nav aria-label="Rodapé"><a href="index.html">Início</a><a href="feitas.html">Já fiz</a><a href="quero-fazer.html">Quero fazer</a><a href="dicas.html">Dicas</a><a href="adicionar.html">Adicionar por link</a></nav>
+    </div>
+    <div class="site-footer__row"><span>Receitas do Tim</span><a href="#conteudo">Voltar ao topo ↑</a></div>
+    <p class="site-footer__brand brand-type" aria-hidden="true">Receitas do Tim</p>
+  </div>
+</footer>
+
+<div class="toast" role="status" aria-live="polite"></div>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/receitas-importadas.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

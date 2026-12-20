@@ -1,0 +1,399 @@
+/* Gerado por servidor.py: receitas importadas a partir de um link. */
+window.RECEITAS_IMPORTADAS = [
+  {
+    "id": "shepherd-s-pie",
+    "nome": "Shepherd's Pie",
+    "estado": "feita",
+    "categoria": "Outras",
+    "tempo": "",
+    "porcoes": "",
+    "guardada": "2026-12-20",
+    "fonte": "The Cooking Guy",
+    "link": "https://www.thecookingguy.com/recipes/shepherds-pie",
+    "foto": "https://cdn.prod.website-files.com/657a7aac36df076237527e36/658e6b4e005946f4a63a3e7c_sheperadspie.avif",
+    "galeria": [],
+    "lembretes": [],
+    "datas": [
+      "2026-12-20"
+    ],
+    "ingredientes": [
+      "1 tablespoon olive oil",
+      "1 small onion, diced",
+      "10 ounce package frozen baby peas, defrosted",
+      "One pound cooked roast beef",
+      "6 ounces beef gravy",
+      "1 1/2 to 2 cups mashed potatoes",
+      "One - 2 ounce package ready bacon, chopped fine",
+      "Kosher salt and freshly ground pepper to taste"
+    ],
+    "passos": [
+      [
+        "",
+        "Preheat oven to 400 degrees"
+      ],
+      [
+        "",
+        "Heat large skillet on the stove, add oil and onion and cook until softened, then add peas - combine well"
+      ],
+      [
+        "",
+        "Chop roast beef into a small dice and add to onion mixture with gravy, mix well and heat through"
+      ],
+      [
+        "",
+        "Place beef mixture in bottom of a 9X9 casserole dish"
+      ],
+      [
+        "",
+        "Cook bacon briefly (just to crisp slightly) in the pan that the beef came out of"
+      ],
+      [
+        "",
+        "Add bacon to mashed potatoes - mix well and spoon on top of the beef mixture"
+      ],
+      [
+        "",
+        "Bake about 30 minutes until top browns - serve"
+      ]
+    ],
+    "importada": true,
+    "video": "https://www.youtube.com/watch?v=qmUPJhL55bI"
+  },
+  {
+    "id": "zesty-salmon-tacos",
+    "nome": "Tacos de salmão com lima",
+    "estado": "quero",
+    "categoria": "Pratos",
+    "tempo": "20 min",
+    "porcoes": "2 pessoas",
+    "guardada": "2026-12-20",
+    "fonte": "Jamie Oliver",
+    "link": "https://www.jamieoliver.com/recipes/salmon/zesty-salmon-tacos/",
+    "foto": "https://asset.jamieoliver.com/images/cq7w2e71/production/51ba901027c0ff79b04763d2f4c57395fa7ab8bd-1333x2000.jpg/20MM_Day4_455_Salmon%20Tacos.webp?rect=0,334,1333,1333&w=1200&h=1200&fm=webp&q=75&fit=crop&auto=format",
+    "galeria": [],
+    "lembretes": [],
+    "datas": [],
+    "ingredientes": [
+      "1 lata de milho doce (200 g)",
+      "½ molho de coentros (15 g)",
+      "2 limas",
+      "80 g de couve branca",
+      "1 c. chá bem cheia de pasta de chipotle",
+      "½ abacate maduro",
+      "2 tomates maduros (160 g)",
+      "2 lombos de salmão ou truta com pele, sem escamas nem espinhas (130 g cada)",
+      "6 tortilhas de milho pequenas",
+      "2 c. sopa de natas ácidas"
+    ],
+    "passos": [
+      [
+        "Salsa de milho e couve",
+        "Deitar o milho no liquidificador com um pouco do líquido da lata, metade dos coentros, com os pés, e o sumo de 1 lima. Triturar até ficar liso e temperar. Cortar a couve em tiras muito finas e envolver com a pasta de chipotle."
+      ],
+      [
+        "Abacate e tomate",
+        "Ralar fino a casca da outra lima e reservar. Tirar o caroço ao abacate, cortar a polpa em fatias finas e regar com metade do sumo de lima que sobra. Fatiar os tomates e temperar com um pouco de flor de sal."
+      ],
+      [
+        "Salmão",
+        "Aquecer uma frigideira antiaderente grande em lume médio-alto. Cortar cada lombo ao comprido em 3 tiras iguais, temperar com sal e com a raspa de lima. Pôr um fio de azeite na frigideira e fritar o salmão 2 minutos de cada lado, até dourar e ficar cozinhado. Aquecer as tortilhas por cima."
+      ],
+      [
+        "Servir",
+        "Barrar cada tortilha quente com uma colher de salsa de milho e dividir o tomate, o abacate e a couve. Pôr o salmão por cima e terminar com as natas ácidas e o resto dos coentros. Servir com gomos de lima e a salsa que sobrou."
+      ]
+    ],
+    "importada": true,
+    "traduzida": true
+  },
+  {
+    "id": "pizza-fritte-duo",
+    "nome": "Pizza fritta, duas maneiras",
+    "estado": "quero",
+    "categoria": "Pratos",
+    "tempo": "20 min",
+    "porcoes": "2 pessoas",
+    "guardada": "2026-12-20",
+    "fonte": "Jamie Oliver",
+    "link": "https://www.jamieoliver.com/recipes/pizza/pizza-fritte-duo/",
+    "foto": "https://asset.jamieoliver.com/images/cq7w2e71/production/5a7331e7cae43d5f6debb560235ef68e6ba3c3e7-1333x2000.jpg/20MM_Day9_039_Pizza_Fritte.webp?rect=138,395,1179,1179&w=1200&h=1200&fm=webp&q=75&fit=crop&auto=format",
+    "galeria": [],
+    "lembretes": [],
+    "datas": [],
+    "ingredientes": [
+      "150 g de farinha com fermento, e mais para polvilhar",
+      "80 g de favas congeladas",
+      "1 tomate maduro (100 g)",
+      "½ dente de alho pequeno",
+      "½ c. chá de orégãos secos",
+      "½ malagueta vermelha fresca",
+      "1 raminho de manjericão",
+      "½ limão",
+      "½ bola de mozzarella (de 125 g)",
+      "20 g de pecorino ou parmesão"
+    ],
+    "passos": [
+      [
+        "Massa",
+        "Ferver água na chaleira. Pôr a farinha numa taça com uma pitada de flor de sal, fazer um buraco no meio e juntar aos poucos 90 ml de água, a mexer com um garfo até ficar difícil de misturar. Juntar com as mãos numa massa, dividir em 4 bolas e deixar descansar um pouco."
+      ],
+      [
+        "Favas e molho de tomate",
+        "Cozer as favas 2 minutos em água a ferver e escorrer. Cortar o tomate ao meio e ralá-lo fino pelo lado cortado para uma taça, deitando fora a pele. Ralar o alho para lá e misturar com os orégãos e 1 c. chá de azeite virgem extra; temperar com sal e pimenta. Picar a malagueta e separar as folhas de manjericão."
+      ],
+      [
+        "Pasta de favas",
+        "Pôr as favas numa picadora pequena com 1 c. chá de azeite virgem extra. Ralar e reservar a raspa do limão e espremer o sumo para a picadora. Triturar até ficar uma pasta grossa, com um pouco de água se for preciso, e temperar."
+      ],
+      [
+        "Fritar",
+        "Aquecer numa frigideira grande, em lume médio-alto, azeite com ½ cm de altura. Estender cada bola numa bancada enfarinhada num disco de 14 cm. Fritar duas de cada vez, 3 minutos, a virar a meio, até estarem douradas, fofas e cozinhadas. Escorrer em papel de cozinha."
+      ],
+      [
+        "Montar",
+        "Cobrir duas com a pasta de favas, mozzarella rasgada, a raspa de limão, malagueta e manjericão. Nas outras duas, pôr o molho de tomate e ralar o parmesão por cima. Terminar com um fio de azeite virgem extra, se quiseres."
+      ]
+    ],
+    "importada": true,
+    "traduzida": true
+  },
+  {
+    "id": "sausage-rolls",
+    "nome": "Folhados de salsicha",
+    "estado": "quero",
+    "categoria": "Entradas",
+    "tempo": "1 h 5 min",
+    "porcoes": "4 pessoas",
+    "guardada": "2026-12-20",
+    "fonte": "Jamie Oliver",
+    "link": "https://www.jamieoliver.com/recipes/pork/sausage-rolls/",
+    "foto": "https://asset.jamieoliver.com/images/cq7w2e71/production/a09e7e1437677f38e5f3a49c1c3419970a8b4d3d-973x1300.jpg/a09e7e1437677f38e5f3a49c1c3419970a8b4d3d-973x1300.webp?rect=0,164,973,973&w=1200&h=1200&fm=webp&q=75&fit=crop&auto=format",
+    "galeria": [],
+    "lembretes": [],
+    "datas": [],
+    "ingredientes": [
+      "Azeite",
+      "1 cebola roxa, descascada e às fatias finas",
+      "1 raminho de salva fresca, só as folhas",
+      "6 salsichas frescas de porco",
+      "1 mão-cheia de pão ralado",
+      "Noz-moscada, para ralar",
+      "250 g de massa folhada",
+      "1 ovo",
+      "Um pouco de leite"
+    ],
+    "passos": [
+      [
+        "Cebola",
+        "Aquecer o forno a 180 °C. Aquecer o azeite num tacho e juntar a cebola. Cozinhar em lume brando cerca de 20 minutos, até ficar macia e dourada. Juntar a salva, cozinhar mais um ou dois minutos e espalhar num prato para arrefecer."
+      ],
+      [
+        "Recheio",
+        "Com uma faca afiada, abrir a pele das salsichas e tirar a carne. Pôr numa taça com a cebola e a salva já frias e o pão ralado. Ralar bastante noz-moscada e amassar bem com as mãos."
+      ],
+      [
+        "Massa",
+        "Numa bancada enfarinhada, estender a massa num retângulo grande com uns 3 mm de espessura e cortar ao comprido em dois retângulos iguais. Enrolar o recheio em forma de chouriço com as mãos e pôr ao longo do centro de cada retângulo."
+      ],
+      [
+        "Fechar",
+        "Bater o ovo com o leite e pincelar a massa. Dobrar um dos lados por cima do recheio e pressionar com os dedos ou com a ponta de uma colher para selar."
+      ],
+      [
+        "Forno",
+        "Cortar os rolos no tamanho que quiseres e espaçá-los num tabuleiro. Pincelar com o resto do ovo e cozer 25 minutos, até estarem fofos, dourados e cozinhados. Servir com picles e uma salada de agrião."
+      ]
+    ],
+    "importada": true,
+    "forno": "180 °C",
+    "traduzida": true
+  },
+  {
+    "id": "the-best-hazelnut-ice-cream",
+    "nome": "Gelado de avelã",
+    "estado": "feita",
+    "categoria": "Doces",
+    "tempo": "18 min",
+    "porcoes": "6 pessoas",
+    "guardada": "2026-12-19",
+    "fonte": "El Mundo Eats",
+    "link": "https://www.elmundoeats.com/hazelnut-ice-cream/",
+    "foto": "https://www.elmundoeats.com/wp-content/uploads/2023/07/Hazelnut-ice-cream-in-a-cone.jpg",
+    "galeria": [
+      "https://www.elmundoeats.com/wp-content/uploads/2023/07/Ice-cream-cone-laying-flat-on-a-table.jpg",
+      "https://www.elmundoeats.com/wp-content/uploads/2023/07/Scooping-hazelnut-ice-cream-from-a-tin.jpg",
+      "https://www.elmundoeats.com/wp-content/uploads/2023/07/Ice-cream-cone-in-a-glass.jpg"
+    ],
+    "lembretes": [],
+    "datas": [
+      "2026-12-19"
+    ],
+    "ingredientes": [
+      "1½ chávena de avelãs torradas, sem pele (cerca de 200 g)",
+      "6 gemas de ovos grandes",
+      "⅔ chávena de açúcar branco (cerca de 135 g)",
+      "3 chávenas de leite gordo (cerca de 720 ml)",
+      "½ chávena de natas para bater (cerca de 120 ml)",
+      "1 c. chá de essência de baunilha",
+      "2 a 3 pitadas de sal"
+    ],
+    "passos": [
+      [
+        "Manteiga de avelã",
+        "Na taça mais pequena da picadora, triturar as avelãs até ficar uma manteiga lisa. Raspar as paredes com uma espátula de vez em quando. Reservar."
+      ],
+      [
+        "Gemas e açúcar",
+        "Numa taça grande, bater as gemas com o açúcar com uma vara de arames até a mistura ficar clara. Reservar."
+      ],
+      [
+        "Aquecer o leite",
+        "Num tacho, juntar o leite, as natas, a baunilha, o sal e a manteiga de avelã. Aquecer em lume médio, a mexer até ficar tudo bem misturado, sem deixar ferver."
+      ],
+      [
+        "Temperar as gemas",
+        "Sem parar de bater, deitar devagar cerca de 1 chávena da mistura quente sobre as gemas, para não talharem. Depois verter as gemas para o tacho."
+      ],
+      [
+        "Creme",
+        "Cozinhar 10 minutos em lume brando, sempre a mexer para não pegar. Está pronto quando engrossa, cobre as costas de uma colher de pau e, ao passar o dedo, o risco fica marcado."
+      ],
+      [
+        "Coar",
+        "Passar o creme por um passador para uma taça, a pressionar com a colher de pau para a avelã passar. Só ficam para trás os grumos, se os houver."
+      ],
+      [
+        "Arrefecer",
+        "Cobrir com película aderente encostada à superfície do creme. Deixar arrefecer à temperatura ambiente e levar ao frigorífico de um dia para o outro. Pôr a taça da máquina de gelados no congelador, como indica o manual."
+      ],
+      [
+        "Bater na máquina",
+        "Deitar o creme frio na taça congelada, dentro da máquina, e bater cerca de 30 minutos. O tempo varia de máquina para máquina."
+      ],
+      [
+        "Servir",
+        "Servir logo, para um gelado cremoso, ou guardar num recipiente fechado no congelador 1 a 2 horas, para ficar mais firme."
+      ]
+    ],
+    "importada": true,
+    "video": "https://www.youtube.com/watch?v=NgOTF4oupdo",
+    "traduzida": true
+  },
+  {
+    "id": "loaded-caesar-salad-dip",
+    "nome": "Dip de salada César",
+    "estado": "quero",
+    "categoria": "Entradas",
+    "tempo": "15 min",
+    "porcoes": "4 pessoas",
+    "guardada": "2026-12-19",
+    "fonte": "Jamie Oliver",
+    "link": "https://www.jamieoliver.com/recipes/dips-salsas/loaded-caesar-salad-dip/",
+    "foto": "https://asset.jamieoliver.com/images/cq7w2e71/production/4333dbf73ef8bf7920d393f34e0119a8ceb3902d-1333x2000.jpg/01%20LOADED%20CAESAR%20036.webp?rect=60,157,1273,1273&w=1200&h=1200&fm=webp&q=75&fit=crop&auto=format",
+    "galeria": [],
+    "lembretes": [],
+    "datas": [],
+    "ingredientes": [
+      "8 fatias de bacon fumado",
+      "100 g queijo parmesão",
+      "1 baguete",
+      "2 limões",
+      "1 frasco de feijão branco (570 g)",
+      "1 lata de anchovas em azeite (50 g)",
+      "1 dente de alho",
+      "2 c. chá mostarda de Dijon",
+      "2 c. chá molho inglês",
+      "50 ml azeite virgem extra, e mais para servir",
+      "2 alfaces pequenas (little gem)",
+      "1 endívia branca",
+      "1 endívia roxa",
+      "30 g ervas frescas: manjericão, hortelã, cerefólio, estragão ou salsa"
+    ],
+    "passos": [
+      [
+        "Bacon e pão",
+        "Aquecer o forno a 180 °C. Estender o bacon num tabuleiro forrado. Noutro tabuleiro forrado, ralar 40 g de parmesão e pôr por cima a baguete em fatias de 1 cm. Levar os dois ao forno 12 minutos, até o bacon estalar, o queijo derreter e o pão alourar."
+      ],
+      [
+        "Dip",
+        "Entretanto, ralar a casca dos limões e 40 g de parmesão para a picadora e espremer o sumo. Juntar o feijão com o líquido, as anchovas com o azeite, o alho descascado, a mostarda e o molho inglês."
+      ],
+      [
+        "Azeite",
+        "Triturar bem e, com a picadora a trabalhar, juntar o azeite em fio até ficar um dip espesso e brilhante. Temperar com sal e pimenta preta."
+      ],
+      [
+        "Folhas",
+        "Aparar as alfaces e as endívias e separar as folhas, que servem de colher. Pôr as ervas numa taça com água e gelo."
+      ],
+      [
+        "Servir",
+        "Espalhar o dip numa travessa e espetar as fatias de baguete e as folhas. Esfarelar o bacon por cima, escorrer as ervas e espalhá-las, e acabar com o resto do parmesão ralado e um fio de azeite."
+      ]
+    ],
+    "importada": true,
+    "forno": "180 °C",
+    "traduzida": true
+  },
+  {
+    "id": "the-best-fudgy-brownie",
+    "nome": "Brownies húmidos de chocolate negro",
+    "estado": "feita",
+    "categoria": "Doces",
+    "tempo": "45 min",
+    "porcoes": "9 quadrados",
+    "guardada": "2026-12-19",
+    "fonte": "Spice Bangla",
+    "link": "https://www.spicebangla.com/fudgy-brownie-recipe/",
+    "foto": "fotos/brownies-humidos.jpg",
+    "galeria": [],
+    "lembretes": [],
+    "datas": [
+      "2026-12-19"
+    ],
+    "ingredientes": [
+      "200 g chocolate negro",
+      "115 g manteiga",
+      "200 g açúcar branco",
+      "100 g açúcar mascavado",
+      "3 ovos médios",
+      "¼ c. chá sal",
+      "1 c. chá essência de baunilha",
+      "65 g farinha de trigo",
+      "25 g cacau em pó"
+    ],
+    "passos": [
+      [
+        "Forma",
+        "Untar uma forma de 18 × 18 cm com manteiga derretida e forrar com papel vegetal, a sobrar dos lados. Aquecer o forno a 180 °C."
+      ],
+      [
+        "Chocolate",
+        "Partir o chocolate em pedaços pequenos para uma taça resistente ao calor e juntar a manteiga. Derreter em banho-maria, sem a taça tocar na água, a mexer até ficar liso. Tirar do lume e deixar arrefecer."
+      ],
+      [
+        "Açúcar e ovos",
+        "Noutra taça, juntar os dois açúcares e acrescentar os ovos um a um, a bater com a vara de arames."
+      ],
+      [
+        "Juntar",
+        "Quando estiver um pouco cremoso, juntar o sal, a baunilha e o chocolate já morno. Misturar bem: a massa fica espessa."
+      ],
+      [
+        "Farinha e cacau",
+        "Peneirar a farinha e o cacau para a taça e envolver com uma espátula, com cuidado."
+      ],
+      [
+        "Forno",
+        "Deitar na forma, dar umas pancadinhas para espalhar por igual e cozer cerca de 30 minutos."
+      ],
+      [
+        "Arrefecer",
+        "Deixar arrefecer pelo menos 15 minutos antes de cortar em 9 quadrados."
+      ]
+    ],
+    "importada": true,
+    "forno": "180 °C",
+    "traduzida": true
+  }
+];

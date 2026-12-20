@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="assets/img/favicon.svg?v=1" type="image/svg+xml">
+<title>Receitas do Tim</title>
+<meta name="description" content="O caderno de cozinha do Tim: receitas que já fiz, as que quero fazer e dicas.">
+<script>document.documentElement.classList.add('js');try{if(sessionStorage.getItem('rt-t')){document.documentElement.classList.add('is-entering');sessionStorage.removeItem('rt-t')}}catch(e){}</script>
+<link rel="stylesheet" href="https://unpkg.com/lenis@1.1.13/dist/lenis.css">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="home" class="has-hero">
+<a class="skip" href="#conteudo">Saltar para o conteúdo</a>
+<div class="curtain" aria-hidden="true"><span>Receitas do Tim</span></div>
+
+<header class="site-header">
+  <a class="brand" href="index.html" aria-label="Receitas do Tim, início"><img class="brand__logo brand__logo--light" src="assets/img/tim-logo.svg?v=5" alt="" width="1612" height="2091"><img class="brand__logo brand__logo--dark" src="assets/img/tim-logo-linhas.svg?v=1" alt="" width="1687" height="2167"></a>
+  <nav class="nav" aria-label="Principal">
+    <a href="feitas.html">Já fiz</a>
+    <a href="quero-fazer.html">Quero fazer</a>
+    <a href="dicas.html">Dicas</a>
+    <a class="pill" href="adicionar.html">Adicionar por link</a>
+  </nav>
+  <button class="pill menu-btn" type="button" aria-expanded="false" aria-controls="menu-movel">Menu</button>
+</header>
+<nav class="mobile-menu" id="menu-movel" aria-label="Menu">
+  <div class="mobile-menu__links">
+    <a href="feitas.html"><span class="mm__label">Já fiz</span><span class="mm__hint">O que já saiu da cozinha</span></a>
+    <a href="quero-fazer.html"><span class="mm__label">Quero fazer</span><span class="mm__hint">A lista de espera</span></a>
+    <a href="dicas.html"><span class="mm__label">Dicas</span><span class="mm__hint">Temperaturas e truques</span></a>
+  </div>
+  <div class="mobile-menu__foot">
+    <a class="mobile-menu__cta" href="adicionar.html">Adicionar por link <span aria-hidden="true">→</span></a>
+    <p>Caderno de cozinha pessoal</p>
+  </div>
+</nav>
+
+<main id="conteudo">
+  <section class="hero" aria-label="Receitas do Tim">
+    <div class="media hero__bg"><img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=2400&q=80" alt="Pratos vistos de cima numa mesa escura"></div>
+    <div class="hero__shade"></div>
+    <div class="hero__content">
+      <div class="hero__meta" data-fade>
+        <p class="hero__lede"><span>O que já cozinhei, o que quero experimentar</span> <span>e os truques que não quero esquecer.</span></p>
+        <a class="hero__down" href="#t-feitas">Ver receitas ↓</a>
+      </div>
+      <h1 class="hero__title" data-lines><span class="line"><span>Receitas do Tim</span></span></h1>
+    </div>
+  </section>
+
+  <section class="section wrap" aria-labelledby="t-feitas">
+    <header class="sec-head">
+      <h2 class="display display--md" id="t-feitas" data-lines><span class="line"><span>Já fiz</span></span></h2>
+      <div class="sec-head__aside"><p>As receitas que já saíram da cozinha, com os lembretes da última vez.</p><a class="more" href="feitas.html"><span>Ver todas</span></a></div>
+    </header>
+    <div class="cards" id="home-feitas"></div>
+  </section>
+
+  <section class="section band" aria-labelledby="t-quero">
+    <div class="wrap">
+      <header class="sec-head">
+      <h2 class="display display--md" id="t-quero" data-lines><span class="line"><span>Quero fazer</span></span></h2>
+      <div class="sec-head__aside"><p>Quando fizeres uma, marca Já fiz e ela passa para o caderno.</p><a class="more" href="quero-fazer.html"><span>Ver a lista</span></a></div>
+    </header>
+      <div class="cards" id="home-quero"></div>
+    </div>
+  </section>
+
+  <section class="section wrap" aria-labelledby="t-galeria">
+    <header class="sec-head">
+      <h2 class="display display--md" id="t-galeria" data-lines><span class="line"><span>Galeria</span></span></h2>
+      <div class="sec-head__aside"><p>O que já saiu da cozinha, nas fotos que juntei a cada receita.</p><a class="more" href="feitas.html"><span>Ver o que já fiz</span></a></div>
+    </header>
+    <div class="strip" id="home-galeria"></div>
+  </section>
+
+  <section class="section wrap" aria-labelledby="t-link">
+    <div class="cta cta--premium">
+      <div class="cta__text" data-fade>
+        <p class="cta__kicker">Nova receita</p>
+        <h2 class="display display--md" id="t-link">Tens um link?</h2>
+        <p class="cta__lede">Cola-o aqui e eu escrevo a receita para o caderno, com ingredientes, passos e o link para o original.</p>
+        <form class="cta__form" action="adicionar.html" method="get">
+          <label for="cta-url" class="sr-only">Link da receita</label>
+          <input class="cta__field" id="cta-url" name="url" type="text" inputmode="url" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Cola aqui o link" required>
+          <button class="cta__go" type="submit">Continuar <span aria-hidden="true">→</span></button>
+        </form>
+        <p class="cta__sources">Blogs, YouTube, Instagram ou TikTok</p>
+      </div>
+      <div class="media cta__img" data-reveal aria-hidden="true"><img src="fotos/bolachas-mistura.jpg" alt="" loading="lazy"></div>
+    </div>
+  </section>
+
+  <section class="section wrap" aria-labelledby="t-dicas">
+    <header class="sec-head">
+      <h2 class="display display--md" id="t-dicas" data-lines><span class="line"><span>Dicas</span></span></h2>
+      <div class="sec-head__aside"><p>Termómetro na parte mais grossa, sem tocar no osso. Tira do lume 3–5 °C antes do ponto.</p><a class="more" href="dicas.html"><span>Todas as dicas</span></a></div>
+    </header>
+    <div class="dmag">
+      <figure class="dmag__photo media" data-reveal>
+        <img src="https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?auto=format&fit=crop&w=1600&q=75" alt="Carne a ser fatiada numa tábua" loading="lazy">
+        <figcaption class="dmag__quote"><span>Antes de cortar</span><p>Deixa a carne repousar 5 a 10 minutos. Os sucos voltam ao centro.</p></figcaption>
+      </figure>
+      <div class="dmag__side" data-fade>
+        <div class="dmag__group">
+          <p class="dmag__label">Temperatura interna</p>
+          <ul class="dmag__temps">
+            <li><span class="dmag__food">Picanha<em>média-mal</em></span><span class="dmag__deg tnum">55–57<sup>°C</sup></span></li>
+            <li><span class="dmag__food">Vaca<em>média</em></span><span class="dmag__deg tnum">60–63<sup>°C</sup></span></li>
+            <li><span class="dmag__food">Porco<em>lombo</em></span><span class="dmag__deg tnum">63<sup>°C</sup></span></li>
+            <li><span class="dmag__food">Frango<em>peito</em></span><span class="dmag__deg tnum">74<sup>°C</sup></span></li>
+            <li><span class="dmag__food">Carne picada<em>bem passada</em></span><span class="dmag__deg tnum">71<sup>°C</sup></span></li>
+            <li><span class="dmag__food">Salmão<em>no ponto</em></span><span class="dmag__deg tnum">50–52<sup>°C</sup></span></li>
+          </ul>
+        </div>
+        <div class="dmag__group dmag__tips">
+          <p class="dmag__label">Também ajuda</p>
+          <div class="dmag__tip"><h3>Secar antes de selar</h3><p>Seca com papel de cozinha. Molhada, a carne coze em vez de dourar.</p></div>
+          <div class="dmag__tip"><h3>Sal na água da massa</h3><p>Cerca de 10 g por litro. Guarda uma concha para ligar o molho.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="site-footer__top">
+      <p>Um caderno de cozinha, só para mim. O que já fiz, o que quero fazer e o que não posso esquecer.</p>
+      <nav aria-label="Rodapé"><a href="feitas.html">Já fiz</a><a href="quero-fazer.html">Quero fazer</a><a href="dicas.html">Dicas</a><a href="adicionar.html">Adicionar por link</a></nav>
+    </div>
+    <div class="site-footer__row"><span>Receitas do Tim</span><a href="#conteudo">Voltar ao topo ↑</a></div>
+    <p class="site-footer__brand brand-type" aria-hidden="true">Receitas do Tim</p>
+  </div>
+</footer>
+
+<div class="toast" role="status" aria-live="polite"></div>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/receitas-importadas.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
