@@ -1,6 +1,119 @@
 /* Gerado automaticamente: receitas importadas a partir de um link. */
 window.RECEITAS_IMPORTADAS = [
   {
+    "id": "lemon-old-fashioned-donut-loaf",
+    "nome": "Lemon Old-Fashioned Donut Loaf",
+    "estado": "quero",
+    "categoria": "Donut Loaf",
+    "tempo": "2h 30 min",
+    "porcoes": "One 9x5-inch loaf",
+    "guardada": "2026-12-20",
+    "fonte": "Obsessed Cakes",
+    "link": "https://obsessedcakes.com/recipes/lemon-old-fashioned-donut-loaf",
+    "foto": "https://obsessedcakes.com/recipes/lemon-old-fashioned-donut-loaf/lemon-glazed-cut-loaf-16x9.jpg",
+    "galeria": [],
+    "lembretes": [],
+    "datas": [],
+    "ingredientes": [
+      "115 g (about 3/4 cup + 3 tablespoons + 1 teaspoon) all-purpose flour",
+      "80 g (about 6 tablespoons + 1 1/2 teaspoons) granulated sugar",
+      "1/2 teaspoon fine sea salt",
+      "85 g (about 6 tablespoons) cold butter, cubed",
+      "1/2 teaspoon vanilla bean paste",
+      "253 g (about 2 cups + 2 tablespoons) all-purpose flour",
+      "15 g (about 2 tablespoons + 1/2 teaspoon) cornstarch",
+      "1 3/4 teaspoons baking powder",
+      "1/4 teaspoon baking soda",
+      "3/4 teaspoon fine sea salt",
+      "1/4 teaspoon ground nutmeg",
+      "220 g (about 1 cup + 2 tablespoons) granulated sugar",
+      "2 tablespoons finely grated lemon zest",
+      "117 g (about 1/2 cup + 1 teaspoon) neutral oil",
+      "170 g (about 2/3 cup + 1 teaspoon) plain unsweetened yogurt, room temperature",
+      "1 tablespoon vanilla bean paste",
+      "1/2 teaspoon lemon extract",
+      "2 tablespoons fresh lemon juice",
+      "108 g (about 7 tablespoons) milk, room temperature",
+      "2 tablespoons poppy seeds",
+      "275 g (about 2 1/4 cups) powdered sugar, sifted",
+      "15 g (about 1 tablespoon + 1/4 teaspoon) fresh lemon juice",
+      "45 g (about 3 tablespoons) milk",
+      "Pinch fine sea salt",
+      "Coarse sanding sugar, for sprinkling"
+    ],
+    "passos": [
+      [
+        "Preheat the oven to 350°F (175°C)",
+        "Grease and fully line a 9x5-inch loaf pan with parchment paper."
+      ],
+      [
+        "",
+        "In a medium bowl, whisk together the flour, granulated sugar, and salt for the streusel. Add the cold butter and vanilla bean paste. Work together with your fingertips until a mixture of fine crumbs and large buttery clusters forms. Refrigerate while preparing the batter."
+      ],
+      [
+        "",
+        "In a large bowl, combine the granulated sugar and lemon zest. Rub the zest into the sugar with your fingertips until the sugar is fragrant and lightly moistened."
+      ],
+      [
+        "",
+        "Whisk in the oil, yogurt, vanilla bean paste, lemon extract, lemon juice, and milk until completely smooth."
+      ],
+      [
+        "",
+        "If making the lemon poppy seed variation, whisk in the poppy seeds."
+      ],
+      [
+        "",
+        "Sift the flour, cornstarch, baking powder, baking soda, salt, and nutmeg over the wet ingredients. Whisk just until combined and no dry streaks remain. Do not overmix."
+      ],
+      [
+        "",
+        "Spread just under half of the batter into the prepared loaf pan."
+      ],
+      [
+        "",
+        "Sprinkle half of the chilled streusel evenly over the batter."
+      ],
+      [
+        "",
+        "Carefully spread the remaining batter over the streusel until completely covered."
+      ],
+      [
+        "",
+        "Sprinkle the remaining streusel evenly over the top, leaving plenty of large buttery clusters."
+      ],
+      [
+        "",
+        "Sprinkle generously with clear coarse sanding sugar before baking. I sprinkle a lot."
+      ],
+      [
+        "Bake at 350°F for 55-90 minutes",
+        "Check the loaf at 45 minutes to see how the streusel is browning and tent loosely with foil if needed."
+      ],
+      [
+        "",
+        "Before you take the loaf out Baking time is a guide, not a deadline. Check the center: Insert a skewer or toothpick into the cake in the center, avoiding the streusel layer. Ready to come out: The center no longer jiggles and the tester comes out clean or with moist crumbs. No wet batter. Keep baking: Thick, paste-like batter: bake 3-5 minutes more. Wet batter: bake 7-10 minutes more. Then test the center again. The 205-210°F (96-99°C) range is an extra check. Batter on the tester still means keep baking, even at that temperature. An underbaked center can collapse as the loaf cools."
+      ],
+      [
+        "",
+        "Cool in the pan for 20 minutes, then carefully lift the loaf onto a wire rack. Let it cool until warm but no longer hot."
+      ],
+      [
+        "",
+        "Whisk together the powdered sugar, lemon juice, 45 g milk, and salt until completely smooth. Add additional milk 1 teaspoon at a time until the glaze ribbons off the whisk but is not watery."
+      ],
+      [
+        "",
+        "Spoon or pour the glaze generously over the warm loaf once it no longer feels hot, allowing it to run naturally down the sides."
+      ],
+      [
+        "",
+        "Allow the glaze to set before slicing."
+      ]
+    ],
+    "importada": true
+  },
+  {
     "id": "old-fashioned-donut-loaf",
     "nome": "Old-Fashioned Donut Loaf",
     "estado": "quero",
