@@ -536,6 +536,12 @@
 
   function animateNew(scope) {
     if (!G) return;
+    // o que está na hero aparece logo ao abrir, a seguir ao título, sem esperar pelo scroll
+    const heroFades = $$('.hero [data-fade]', scope).filter((el) => !el.dataset.done);
+    if (heroFades.length) {
+      heroFades.forEach((el) => { el.dataset.done = 1; });
+      G.to(heroFades, { opacity: 1, y: 0, duration: 1, ease: 'power2.out', stagger: .07, delay: html.classList.contains('is-entering') ? .7 : .5 });
+    }
     window.ScrollTrigger.batch($$('[data-fade]', scope).filter((el) => !el.dataset.done), {
       start: 'top 90%', once: true,
       onEnter: (b) => { b.forEach((el) => { el.dataset.done = 1; }); G.to(b, { opacity: 1, y: 0, duration: 1, ease: 'power2.out', stagger: .07 }); }
