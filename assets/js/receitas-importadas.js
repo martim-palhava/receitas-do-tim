@@ -1,5 +1,101 @@
-/* Gerado por servidor.py: receitas importadas a partir de um link. */
+/* Gerado automaticamente: receitas importadas a partir de um link. */
 window.RECEITAS_IMPORTADAS = [
+  {
+    "id": "old-fashioned-donut-loaf",
+    "nome": "Old-Fashioned Donut Loaf",
+    "estado": "quero",
+    "categoria": "Donut Loaf",
+    "tempo": "2h",
+    "porcoes": "One 9x5-inch loaf",
+    "guardada": "2026-12-20",
+    "fonte": "Obsessed Cakes",
+    "link": "https://obsessedcakes.com/recipes/old-fashioned-donut-loaf",
+    "foto": "https://obsessedcakes.com/recipe-images/old-fashioned-donut-loaf/16x9?v=photo-v2",
+    "galeria": [],
+    "lembretes": [],
+    "datas": [],
+    "ingredientes": [
+      "115 g (about 3/4 cup + 3 tablespoons + 1 teaspoon) all-purpose flour",
+      "80 g (about 6 tablespoons + 1 1/2 teaspoons) granulated sugar",
+      "1/2 teaspoon fine sea salt",
+      "85 g (about 6 tablespoons) cold butter, cubed",
+      "1/2 teaspoon vanilla bean paste",
+      "260 g (about 2 cups + 3 tablespoons) all-purpose flour",
+      "15 g (about 2 tablespoons + 1/2 teaspoon) cornstarch",
+      "1 3/4 teaspoons baking powder",
+      "1/4 teaspoon baking soda",
+      "3/4 teaspoon fine sea salt",
+      "1/4 teaspoon ground nutmeg",
+      "150 g (about 3/4 cup) granulated sugar",
+      "70 g (about 1/3 cup) light brown sugar, packed",
+      "120 g (about 1/2 cup + 2 teaspoons) neutral oil",
+      "200 g (about 3/4 cup + 1 tablespoon) plain unsweetened yogurt, room temperature",
+      "1 tablespoon vanilla bean paste",
+      "135 g (about 1/2 cup + 1 tablespoon) milk, room temperature",
+      "1/2 teaspoon apple cider vinegar",
+      "250 g (about 2 cups + 1 tablespoon) powdered sugar, sifted",
+      "60 g (about 1/4 cup) milk",
+      "1 teaspoon vanilla bean paste",
+      "Pinch fine sea salt",
+      "Coarse sanding sugar, for sprinkling"
+    ],
+    "passos": [
+      [
+        "Preheat the oven to 350°F",
+        "Grease a standard 9x5-inch loaf pan and fully line it with parchment paper."
+      ],
+      [
+        "Make the streusel",
+        "In a medium bowl, whisk together the flour, sugar, and salt. Add the cold cubed butter and vanilla bean paste. Work the mixture together with your fingertips until fine crumbs and large buttery clusters form. Refrigerate while you prepare the batter."
+      ],
+      [
+        "",
+        "In a large bowl, whisk the granulated sugar, brown sugar, oil, yogurt, vanilla bean paste, milk, and apple cider vinegar until completely smooth."
+      ],
+      [
+        "",
+        "Add the all-purpose flour, cornstarch, baking powder, baking soda, salt, and nutmeg. Whisk just until combined. Do not overmix."
+      ],
+      [
+        "",
+        "Spread just under half of the batter into the prepared loaf pan. Scatter about half of the chilled streusel over the batter in an even layer."
+      ],
+      [
+        "",
+        "Add the remaining batter and gently spread it to fully cover the streusel. Do not fill the loaf pan more than 3/4 full, even if some batter remains. Top generously with the remaining streusel, keeping the texture loose and clustered; do not press down."
+      ],
+      [
+        "",
+        "Sprinkle generously with clear coarse sanding sugar before baking. I sprinkle a lot."
+      ],
+      [
+        "Bake at 350°F for 55-90 minutes",
+        "Check the loaf at 45 minutes and tent it loosely with foil if the streusel is browning quickly. Make sure to keep the oven door closed instead of checking frequently."
+      ],
+      [
+        "",
+        "Before you take the loaf out Baking time is a guide, not a deadline. Check the center: Insert a skewer or toothpick into the cake in the center, avoiding the streusel layer. Ready to come out: The tester comes out clean or with moist crumbs. No wet batter. Keep baking: Thick, paste-like batter: bake 3-5 minutes more. Wet batter: bake 7-10 minutes more. Then test the center again. The 205-210°F (96-99°C) range is an extra check. Batter on the tester still means keep baking, even at that temperature. A finished temperature of 210°F or even 212°F is perfectly fine. An underbaked center can collapse as the loaf cools."
+      ],
+      [
+        "",
+        "Cool the loaf in the pan for 20 minutes, then use the parchment to lift it onto a wire rack. Let it cool until warm but no longer hot."
+      ],
+      [
+        "Make the glaze",
+        "Whisk the powdered sugar, milk, vanilla bean paste, and salt until completely smooth and the glaze ribbons off the whisk without becoming watery."
+      ],
+      [
+        "",
+        "Spoon or pour the glaze generously over the warm loaf once it no longer feels hot, allowing it to run naturally down the sides."
+      ],
+      [
+        "",
+        "Allow the glaze to set before slicing."
+      ]
+    ],
+    "importada": true,
+    "video": "https://www.youtube-nocookie.com/watch?v=yzbuRFmbRic"
+  },
   {
     "id": "shepherd-s-pie",
     "nome": "Shepherd's Pie",
