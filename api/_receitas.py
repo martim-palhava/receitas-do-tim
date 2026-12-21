@@ -158,17 +158,46 @@ def steps(instr):
 
 
 def html_list(page, heading):
-    """Quando a receita não traz os dados estruturados: lê a lista que vem a seguir ao título (ex.: Ingredients, Directions)."""
+    """Quando a receita não traz os dados estruturados: lê as listas que vêm a seguir ao título
+    (ex.: Ingredients, Directions), até ao título seguinte. Os subtítulos curtos entre listas
+    (ex.: "Whipped Cream:") viram partes, como '# Whipped Cream'. As notas no fim ficam de fora."""
     for m in re.finditer(r'<h[1-6][^>]*>\s*(?:<[^>]+>\s*)*(?:' + heading + r')\s*:?\s*(?:<[^>]+>\s*)*</h[1-6]>', page, flags=re.I):
-        rest = page[m.end():m.end() + 20000]
-        lst = re.search(r'<(ul|ol)\b[^>]*>(.*?)</\1>', rest, flags=re.S | re.I)
-        if not lst or re.search(r'<h[1-6]', rest[:lst.start()], flags=re.I):
+        rest = page[m.end():m.end() + 60000]
+        nxt = re.search(r'<h[1-6]\b', rest, flags=re.I)
+        block = rest[:nxt.start()] if nxt else rest
+        first = re.search(r'<(ul|ol)\b', block, flags=re.I)
+        if not first:
             continue
-        items = [text(re.sub(r'<[^>]+>', ' ', li)) for li in re.findall(r'<li\b[^>]*>(.*?)</li>', lst.group(2), flags=re.S | re.I)]
-        items = [re.sub(r'\s+', ' ', i).strip() for i in items if i.strip()]
-        if items:
+        items, label = [], ''
+        for tok in re.finditer(r'<li\b[^>]*>(.*?)</li>|<(p|strong|b|h[1-6])\b[^>]*>(.*?)</\2>', block, flags=re.S | re.I):
+            if tok.group(1) is not None:
+                t = text(tok.group(1)).replace('\u200d', '').strip()
+                if t:
+                    if label:
+                        items.append('# ' + label)
+                        label = ''
+                    items.append(t)
+                continue
+            t = re.sub(r'\*\s*see notes\s*\*', '', text(tok.group(3)), flags=re.I).replace('\u200d', '').strip(' *')
+            if not t or len(t) > 60:
+                continue
+            if re.match(r'notes?\b|notas?\b', t, flags=re.I):
+                break
+            if t.endswith(':') or tok.group(2).lower() in ('strong', 'b'):
+                label = t.rstrip(': ').strip()
+        if sum(1 for i in items if i.startswith('# ')) < 2:
+            items = [i for i in items if not i.startswith('# ')]
+        if any(not i.startswith('# ') for i in items):
             return items
     return []
+
+
+def steps_with_parts(lista):
+    """Como steps(), mas mantém as partes ('# Parte') entre os passos."""
+    out = []
+    for i in lista:
+        out.extend([i] if i.startswith('# ') else steps([i]))
+    return out
 
 
 def slug(s):
@@ -207,7 +236,7 @@ def build(url, destino):
     if not ingredientes:
         ingredientes = html_list(page, r'ingredients?|ingredientes')
     if not passos:
-        passos = steps(html_list(page, r'directions|instructions|method|preparation|steps|prepara[çc][ãa]o|modo de prepara[çc][ãa]o'))
+        passos = steps_with_parts(html_list(page, r'directions|instructions|method|preparation|steps|prepara[çc][ãa]o|modo de prepara[çc][ãa]o'))
     if not ingredientes and not passos:
         raise ImportError_('A página tem uma receita, mas sem ingredientes nem passos que eu consiga ler. Manda-me o link no chat.')
 

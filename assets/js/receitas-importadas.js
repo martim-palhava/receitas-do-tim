@@ -2,30 +2,100 @@
 window.RECEITAS_IMPORTADAS = [
   {
     "id": "the-best-hot-chocolate-ever-2-ways",
-    "nome": "The Best Hot Chocolate Ever (2 Ways)",
+    "nome": "Chocolate quente, duas maneiras",
     "estado": "quero",
-    "categoria": "Outras",
-    "tempo": "",
-    "porcoes": "4",
+    "categoria": "Bebidas",
+    "tempo": "45 min",
+    "porcoes": "4 pessoas",
     "guardada": "2026-12-21",
-    "fonte": "joshuaweissman.com",
+    "fonte": "Joshua Weissman",
     "link": "https://www.joshuaweissman.com/recipes/the-best-hot-chocolate-ever-recipe-2-ways",
-    "foto": "https://cdn.prod.website-files.com/6744d2d124649f6ecd466f50/693978c377b5947aff852715_2v2%20(12).jpg",
+    "foto": "https://i.ytimg.com/vi/kzBOTkQRp0A/maxresdefault.jpg",
     "galeria": [],
     "lembretes": [],
     "datas": [],
     "ingredientes": [
-      "2 cups (480mL) heavy whipping cream, cold",
-      "3 Tbsp (38g) granulated sugar",
-      "2 tsp (8g) vanilla bean paste"
+      "# Chocolate quente preferido",
+      "840 ml de leite gordo",
+      "60 ml de natas para bater",
+      "50 g de açúcar",
+      "2 g de sal fino",
+      "5 g de pasta de baunilha ou extrato de baunilha (opcional)",
+      "454 g de chocolate negro 60–70%, bem picado",
+      "Chantilly, para pôr por cima",
+      "# Versão fácil com cacau",
+      "100 g de cacau em pó sem açúcar",
+      "120 g de açúcar em pó",
+      "50 g de açúcar mascavado claro",
+      "2 g de sal fino",
+      "Leite gordo, para servir (¼ de chávena de mistura por cada chávena de leite)",
+      "# Chantilly",
+      "480 ml de natas para bater, frias",
+      "38 g de açúcar",
+      "8 g de pasta de baunilha",
+      "# Mini marshmallows",
+      "120 ml de água (para a gelatina)",
+      "22 g de gelatina em pó sem sabor (3 saquetas)",
+      "300 g de açúcar",
+      "385 g de xarope de milho claro",
+      "120 ml de água (para a calda)",
+      "Uma pitada pequena de sal",
+      "5 g de extrato de baunilha",
+      "Fécula de batata e açúcar em pó, em partes iguais (ou amido de milho em vez da fécula)"
     ],
     "passos": [
+      "# Chocolate quente preferido",
       [
-        "Add your heavy cream to a large bowl",
-        "Begin whisking quickly with a large whisk until the cream begins to thicken slightly, about 2-3 minutes. Sprinkle in the sugar a tablespoon at a time and continue beating until soft peaks, another 1-2 minutes. Gently stir in the vanilla bean paste and optionally transfer to a piping bag fitted with a star tip for serving."
+        "Aquecer",
+        "Num tacho médio, juntar o leite, as natas, o açúcar, o sal e a baunilha. Aquecer em lume médio, mexendo de vez em quando, até estar bem quente e a fumegar, sem ferver."
+      ],
+      [
+        "Juntar o chocolate",
+        "Tirar do lume e juntar o chocolate picado. Deixar 1–2 minutos e depois bater suavemente até derreter e ficar liso. Se for preciso, voltar a lume brando sempre a bater, até ficar espesso e brilhante. Para ficar mais aveludado, passar a varinha ou um passador fino."
+      ],
+      [
+        "Servir",
+        "Deitar nas canecas e pôr chantilly por cima."
+      ],
+      "# Versão fácil com cacau",
+      [
+        "Fazer a mistura",
+        "Numa taça grande, bater o cacau, o açúcar em pó, o açúcar mascavado e o sal até não haver grumos."
+      ],
+      [
+        "Guardar",
+        "Guardar num frasco bem fechado, em sítio fresco e seco, ou usar logo. Dá para várias vezes."
+      ],
+      [
+        "Servir",
+        "Aquecer o leite num tacho pequeno até fumegar, sem ferver. Juntar ¼ de chávena de mistura por cada chávena de leite e bater até dissolver."
+      ],
+      "# Chantilly",
+      [
+        "Bater",
+        "Numa taça grande, bater as natas com uma vara durante 2–3 minutos, até começarem a engrossar. Juntar o açúcar uma colher de cada vez e bater mais 1–2 minutos, até fazer picos suaves. Envolver a baunilha. Se quiseres, pôr num saco de pasteleiro com bico de estrela."
+      ],
+      "# Mini marshmallows | De véspera",
+      [
+        "Hidratar a gelatina",
+        "Na taça da batedeira, misturar a água com a gelatina e deixar repousar enquanto se faz a calda."
+      ],
+      [
+        "Fazer a calda",
+        "Num tacho pequeno, juntar o açúcar, o xarope de milho, o sal e a água, e mexer. Levar a lume médio até ferver e cozer até chegar aos 116 °C. Tirar logo do lume."
+      ],
+      [
+        "Bater",
+        "Com a vara, bater a gelatina em velocidade baixa e ir deitando a calda devagar pela parede da taça, aumentando até ao máximo. Bater 5 minutos, até ficar espesso, branco e cremoso. Baixar a velocidade e juntar a baunilha."
+      ],
+      [
+        "Formar e secar",
+        "Pôr num saco de pasteleiro com uma abertura de ~1 cm. Forrar 2–3 tabuleiros com papel vegetal, untar e polvilhar bem com a mistura de fécula e açúcar em pó. Fazer rolos com ~1 cm de grossura, polvilhar por cima e deixar secar destapado 4–8 horas, de preferência de um dia para o outro. Cortar em pedacinhos de ~1 cm com uma faca afiada ou cortador de pizza."
       ]
     ],
-    "importada": true
+    "importada": true,
+    "traduzida": true,
+    "video": "https://www.youtube.com/watch?v=kzBOTkQRp0A"
   },
   {
     "id": "lemon-old-fashioned-donut-loaf",
