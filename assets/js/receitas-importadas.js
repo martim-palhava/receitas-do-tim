@@ -1,6 +1,33 @@
 /* Gerado automaticamente: receitas importadas a partir de um link. */
 window.RECEITAS_IMPORTADAS = [
   {
+    "id": "the-best-hot-chocolate-ever-2-ways",
+    "nome": "The Best Hot Chocolate Ever (2 Ways)",
+    "estado": "quero",
+    "categoria": "Outras",
+    "tempo": "",
+    "porcoes": "4",
+    "guardada": "2026-12-21",
+    "fonte": "joshuaweissman.com",
+    "link": "https://www.joshuaweissman.com/recipes/the-best-hot-chocolate-ever-recipe-2-ways",
+    "foto": "https://cdn.prod.website-files.com/6744d2d124649f6ecd466f50/693978c377b5947aff852715_2v2%20(12).jpg",
+    "galeria": [],
+    "lembretes": [],
+    "datas": [],
+    "ingredientes": [
+      "2 cups (480mL) heavy whipping cream, cold",
+      "3 Tbsp (38g) granulated sugar",
+      "2 tsp (8g) vanilla bean paste"
+    ],
+    "passos": [
+      [
+        "Add your heavy cream to a large bowl",
+        "Begin whisking quickly with a large whisk until the cream begins to thicken slightly, about 2-3 minutes. Sprinkle in the sugar a tablespoon at a time and continue beating until soft peaks, another 1-2 minutes. Gently stir in the vanilla bean paste and optionally transfer to a piping bag fitted with a star tip for serving."
+      ]
+    ],
+    "importada": true
+  },
+  {
     "id": "lemon-old-fashioned-donut-loaf",
     "nome": "Lemon Old-Fashioned Donut Loaf",
     "estado": "quero",
