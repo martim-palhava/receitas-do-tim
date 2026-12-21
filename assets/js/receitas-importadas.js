@@ -99,11 +99,11 @@ window.RECEITAS_IMPORTADAS = [
   },
   {
     "id": "lemon-old-fashioned-donut-loaf",
-    "nome": "Lemon Old-Fashioned Donut Loaf",
+    "nome": "Bolo donut de limão à antiga",
     "estado": "quero",
-    "categoria": "Donut Loaf",
+    "categoria": "Doces",
     "tempo": "2h 30 min",
-    "porcoes": "One 9x5-inch loaf",
+    "porcoes": "1 bolo (forma de 23 × 13 cm)",
     "guardada": "2026-12-20",
     "fonte": "Obsessed Cakes",
     "link": "https://obsessedcakes.com/recipes/lemon-old-fashioned-donut-loaf",
@@ -112,111 +112,108 @@ window.RECEITAS_IMPORTADAS = [
     "lembretes": [],
     "datas": [],
     "ingredientes": [
-      "115 g (about 3/4 cup + 3 tablespoons + 1 teaspoon) all-purpose flour",
-      "80 g (about 6 tablespoons + 1 1/2 teaspoons) granulated sugar",
-      "1/2 teaspoon fine sea salt",
-      "85 g (about 6 tablespoons) cold butter, cubed",
-      "1/2 teaspoon vanilla bean paste",
-      "253 g (about 2 cups + 2 tablespoons) all-purpose flour",
-      "15 g (about 2 tablespoons + 1/2 teaspoon) cornstarch",
-      "1 3/4 teaspoons baking powder",
-      "1/4 teaspoon baking soda",
-      "3/4 teaspoon fine sea salt",
-      "1/4 teaspoon ground nutmeg",
-      "220 g (about 1 cup + 2 tablespoons) granulated sugar",
-      "2 tablespoons finely grated lemon zest",
-      "117 g (about 1/2 cup + 1 teaspoon) neutral oil",
-      "170 g (about 2/3 cup + 1 teaspoon) plain unsweetened yogurt, room temperature",
-      "1 tablespoon vanilla bean paste",
-      "1/2 teaspoon lemon extract",
-      "2 tablespoons fresh lemon juice",
-      "108 g (about 7 tablespoons) milk, room temperature",
-      "2 tablespoons poppy seeds",
-      "275 g (about 2 1/4 cups) powdered sugar, sifted",
-      "15 g (about 1 tablespoon + 1/4 teaspoon) fresh lemon juice",
-      "45 g (about 3 tablespoons) milk",
-      "Pinch fine sea salt",
-      "Coarse sanding sugar, for sprinkling"
+      "# Streusel",
+      "115 g de farinha de trigo",
+      "80 g de açúcar",
+      "½ c. chá de sal fino",
+      "85 g de manteiga fria, aos cubos",
+      "½ c. chá de pasta de baunilha",
+      "# Massa",
+      "253 g de farinha de trigo",
+      "15 g de amido de milho",
+      "1 ¾ c. chá de fermento em pó",
+      "¼ c. chá de bicarbonato de sódio",
+      "¾ c. chá de sal fino",
+      "¼ c. chá de noz-moscada moída",
+      "220 g de açúcar",
+      "2 c. sopa de raspa de limão fina",
+      "117 g de óleo neutro",
+      "170 g de iogurte natural sem açúcar, à temperatura ambiente",
+      "1 c. sopa de pasta de baunilha",
+      "½ c. chá de extrato de limão",
+      "2 c. sopa de sumo de limão",
+      "108 g de leite, à temperatura ambiente",
+      "2 c. sopa de sementes de papoila (opcional)",
+      "Açúcar grosso (de decorar), para polvilhar",
+      "# Cobertura",
+      "275 g de açúcar em pó, peneirado",
+      "15 g de sumo de limão",
+      "45 g de leite",
+      "Uma pitada de sal fino"
     ],
     "passos": [
+      "# Preparar",
       [
-        "Preheat the oven to 350°F (175°C)",
-        "Grease and fully line a 9x5-inch loaf pan with parchment paper."
+        "Forno e forma",
+        "Aquecer o forno a 175 °C. Untar uma forma de bolo inglês de 23 × 13 cm e forrá-la toda com papel vegetal."
+      ],
+      "# Streusel",
+      [
+        "Fazer o streusel",
+        "Numa taça média, misturar a farinha, o açúcar e o sal. Juntar a manteiga fria e a baunilha e esfregar com as pontas dos dedos até ficarem migalhas finas e alguns pedaços grandes. Guardar no frigorífico enquanto se faz a massa."
+      ],
+      "# Massa",
+      [
+        "Açúcar com limão",
+        "Numa taça grande, juntar o açúcar e a raspa de limão e esfregar com os dedos até o açúcar ficar perfumado e ligeiramente húmido."
       ],
       [
-        "",
-        "In a medium bowl, whisk together the flour, granulated sugar, and salt for the streusel. Add the cold butter and vanilla bean paste. Work together with your fingertips until a mixture of fine crumbs and large buttery clusters forms. Refrigerate while preparing the batter."
+        "Misturar os líquidos",
+        "Juntar o óleo, o iogurte, a baunilha, o extrato e o sumo de limão e o leite, e bater até ficar liso. Para a versão com papoila, juntar agora as sementes."
       ],
       [
-        "",
-        "In a large bowl, combine the granulated sugar and lemon zest. Rub the zest into the sugar with your fingertips until the sugar is fragrant and lightly moistened."
+        "Juntar os secos",
+        "Peneirar por cima a farinha, o amido, o fermento, o bicarbonato, o sal e a noz-moscada. Bater só até não haver farinha à vista, sem mexer demais."
       ],
       [
-        "",
-        "Whisk in the oil, yogurt, vanilla bean paste, lemon extract, lemon juice, and milk until completely smooth."
+        "Primeira camada",
+        "Espalhar pouco menos de metade da massa na forma e pôr por cima metade do streusel."
       ],
       [
-        "",
-        "If making the lemon poppy seed variation, whisk in the poppy seeds."
+        "Segunda camada",
+        "Espalhar com cuidado o resto da massa até tapar o streusel. Cobrir com o resto do streusel, deixando bastantes pedaços grandes."
       ],
       [
-        "",
-        "Sift the flour, cornstarch, baking powder, baking soda, salt, and nutmeg over the wet ingredients. Whisk just until combined and no dry streaks remain. Do not overmix."
+        "Açúcar por cima",
+        "Polvilhar generosamente com o açúcar grosso antes de ir ao forno."
+      ],
+      "# Forno",
+      [
+        "Cozer",
+        "Levar ao forno a 175 °C durante 55 a 90 minutos. Espreitar aos 45 minutos e, se o streusel estiver a alourar depressa, tapar por cima com papel de alumínio, sem apertar. Evitar abrir o forno muitas vezes."
       ],
       [
-        "",
-        "Spread just under half of the batter into the prepared loaf pan."
+        "Ver se está cozido",
+        "Espetar um palito no centro do bolo, sem apanhar a camada de streusel. Está pronto quando o centro já não abana e o palito sai limpo ou com migalhas húmidas, sem massa crua. Se sair massa espessa, cozer mais 3–5 minutos; se sair massa líquida, mais 7–10 minutos, e voltar a testar. Com termómetro, o centro deve estar a 96–99 °C, mas se o palito ainda trouxer massa, continua a cozer. Se o centro ficar cru, o bolo abate ao arrefecer."
       ],
       [
-        "",
-        "Sprinkle half of the chilled streusel evenly over the batter."
+        "Arrefecer",
+        "Deixar 20 minutos na forma e depois levantar pelo papel para uma grelha. Deixar arrefecer até estar morno, mas já não quente."
+      ],
+      "# Cobertura",
+      [
+        "Fazer a cobertura",
+        "Bater o açúcar em pó, o sumo de limão, os 45 g de leite e o sal até ficar liso. Juntar mais leite, uma colher de chá de cada vez, até a cobertura escorrer da vara em fita, sem ficar aguada."
       ],
       [
-        "",
-        "Carefully spread the remaining batter over the streusel until completely covered."
+        "Cobrir",
+        "Com o bolo morno, deitar a cobertura por cima com generosidade e deixá-la escorrer pelos lados."
       ],
       [
-        "",
-        "Sprinkle the remaining streusel evenly over the top, leaving plenty of large buttery clusters."
-      ],
-      [
-        "",
-        "Sprinkle generously with clear coarse sanding sugar before baking. I sprinkle a lot."
-      ],
-      [
-        "Bake at 350°F for 55-90 minutes",
-        "Check the loaf at 45 minutes to see how the streusel is browning and tent loosely with foil if needed."
-      ],
-      [
-        "",
-        "Before you take the loaf out Baking time is a guide, not a deadline. Check the center: Insert a skewer or toothpick into the cake in the center, avoiding the streusel layer. Ready to come out: The center no longer jiggles and the tester comes out clean or with moist crumbs. No wet batter. Keep baking: Thick, paste-like batter: bake 3-5 minutes more. Wet batter: bake 7-10 minutes more. Then test the center again. The 205-210°F (96-99°C) range is an extra check. Batter on the tester still means keep baking, even at that temperature. An underbaked center can collapse as the loaf cools."
-      ],
-      [
-        "",
-        "Cool in the pan for 20 minutes, then carefully lift the loaf onto a wire rack. Let it cool until warm but no longer hot."
-      ],
-      [
-        "",
-        "Whisk together the powdered sugar, lemon juice, 45 g milk, and salt until completely smooth. Add additional milk 1 teaspoon at a time until the glaze ribbons off the whisk but is not watery."
-      ],
-      [
-        "",
-        "Spoon or pour the glaze generously over the warm loaf once it no longer feels hot, allowing it to run naturally down the sides."
-      ],
-      [
-        "",
-        "Allow the glaze to set before slicing."
+        "Deixar firmar",
+        "Esperar que a cobertura firme antes de cortar."
       ]
     ],
-    "importada": true
+    "importada": true,
+    "traduzida": true
   },
   {
     "id": "old-fashioned-donut-loaf",
-    "nome": "Old-Fashioned Donut Loaf",
+    "nome": "Bolo donut à antiga",
     "estado": "quero",
-    "categoria": "Donut Loaf",
+    "categoria": "Doces",
     "tempo": "2h",
-    "porcoes": "One 9x5-inch loaf",
+    "porcoes": "1 bolo (forma de 23 × 13 cm)",
     "guardada": "2026-12-20",
     "fonte": "Obsessed Cakes",
     "link": "https://obsessedcakes.com/recipes/old-fashioned-donut-loaf",
@@ -225,86 +222,95 @@ window.RECEITAS_IMPORTADAS = [
     "lembretes": [],
     "datas": [],
     "ingredientes": [
-      "115 g (about 3/4 cup + 3 tablespoons + 1 teaspoon) all-purpose flour",
-      "80 g (about 6 tablespoons + 1 1/2 teaspoons) granulated sugar",
-      "1/2 teaspoon fine sea salt",
-      "85 g (about 6 tablespoons) cold butter, cubed",
-      "1/2 teaspoon vanilla bean paste",
-      "260 g (about 2 cups + 3 tablespoons) all-purpose flour",
-      "15 g (about 2 tablespoons + 1/2 teaspoon) cornstarch",
-      "1 3/4 teaspoons baking powder",
-      "1/4 teaspoon baking soda",
-      "3/4 teaspoon fine sea salt",
-      "1/4 teaspoon ground nutmeg",
-      "150 g (about 3/4 cup) granulated sugar",
-      "70 g (about 1/3 cup) light brown sugar, packed",
-      "120 g (about 1/2 cup + 2 teaspoons) neutral oil",
-      "200 g (about 3/4 cup + 1 tablespoon) plain unsweetened yogurt, room temperature",
-      "1 tablespoon vanilla bean paste",
-      "135 g (about 1/2 cup + 1 tablespoon) milk, room temperature",
-      "1/2 teaspoon apple cider vinegar",
-      "250 g (about 2 cups + 1 tablespoon) powdered sugar, sifted",
-      "60 g (about 1/4 cup) milk",
-      "1 teaspoon vanilla bean paste",
-      "Pinch fine sea salt",
-      "Coarse sanding sugar, for sprinkling"
+      "# Streusel",
+      "115 g de farinha de trigo",
+      "80 g de açúcar",
+      "½ c. chá de sal fino",
+      "85 g de manteiga fria, aos cubos",
+      "½ c. chá de pasta de baunilha",
+      "# Massa",
+      "260 g de farinha de trigo",
+      "15 g de amido de milho",
+      "1 ¾ c. chá de fermento em pó",
+      "¼ c. chá de bicarbonato de sódio",
+      "¾ c. chá de sal fino",
+      "¼ c. chá de noz-moscada moída",
+      "150 g de açúcar",
+      "70 g de açúcar mascavado claro",
+      "120 g de óleo neutro",
+      "200 g de iogurte natural sem açúcar, à temperatura ambiente",
+      "1 c. sopa de pasta de baunilha",
+      "135 g de leite, à temperatura ambiente",
+      "½ c. chá de vinagre de sidra",
+      "Açúcar grosso (de decorar), para polvilhar",
+      "# Cobertura",
+      "250 g de açúcar em pó, peneirado",
+      "60 g de leite",
+      "1 c. chá de pasta de baunilha",
+      "Uma pitada de sal fino"
     ],
     "passos": [
+      "# Preparar",
       [
-        "Preheat the oven to 350°F",
-        "Grease a standard 9x5-inch loaf pan and fully line it with parchment paper."
+        "Forno e forma",
+        "Aquecer o forno a 175 °C. Untar uma forma de bolo inglês de 23 × 13 cm e forrá-la toda com papel vegetal."
+      ],
+      "# Streusel",
+      [
+        "Fazer o streusel",
+        "Numa taça média, misturar a farinha, o açúcar e o sal. Juntar a manteiga fria e a baunilha e esfregar com as pontas dos dedos até ficarem migalhas finas e alguns pedaços grandes. Guardar no frigorífico enquanto se faz a massa."
+      ],
+      "# Massa",
+      [
+        "Misturar os líquidos",
+        "Numa taça grande, bater os dois açúcares, o óleo, o iogurte, a baunilha, o leite e o vinagre até ficar liso."
       ],
       [
-        "Make the streusel",
-        "In a medium bowl, whisk together the flour, sugar, and salt. Add the cold cubed butter and vanilla bean paste. Work the mixture together with your fingertips until fine crumbs and large buttery clusters form. Refrigerate while you prepare the batter."
+        "Juntar os secos",
+        "Juntar a farinha, o amido, o fermento, o bicarbonato, o sal e a noz-moscada. Bater só até ligar, sem mexer demais."
       ],
       [
-        "",
-        "In a large bowl, whisk the granulated sugar, brown sugar, oil, yogurt, vanilla bean paste, milk, and apple cider vinegar until completely smooth."
+        "Primeira camada",
+        "Espalhar pouco menos de metade da massa na forma e pôr por cima cerca de metade do streusel, numa camada uniforme."
       ],
       [
-        "",
-        "Add the all-purpose flour, cornstarch, baking powder, baking soda, salt, and nutmeg. Whisk just until combined. Do not overmix."
+        "Segunda camada",
+        "Juntar o resto da massa e espalhar com cuidado até tapar o streusel. Não encher a forma mais de ¾, mesmo que sobre massa. Cobrir com o resto do streusel, solto e em pedaços, sem calcar."
       ],
       [
-        "",
-        "Spread just under half of the batter into the prepared loaf pan. Scatter about half of the chilled streusel over the batter in an even layer."
+        "Açúcar por cima",
+        "Polvilhar generosamente com o açúcar grosso antes de ir ao forno."
+      ],
+      "# Forno",
+      [
+        "Cozer",
+        "Levar ao forno a 175 °C durante 55 a 90 minutos. Espreitar aos 45 minutos e, se o streusel estiver a alourar depressa, tapar por cima com papel de alumínio, sem apertar. Evitar abrir o forno muitas vezes."
       ],
       [
-        "",
-        "Add the remaining batter and gently spread it to fully cover the streusel. Do not fill the loaf pan more than 3/4 full, even if some batter remains. Top generously with the remaining streusel, keeping the texture loose and clustered; do not press down."
+        "Ver se está cozido",
+        "Espetar um palito no centro do bolo, sem apanhar a camada de streusel. Está pronto quando o centro já não abana e o palito sai limpo ou com migalhas húmidas, sem massa crua. Se sair massa espessa, cozer mais 3–5 minutos; se sair massa líquida, mais 7–10 minutos, e voltar a testar. Com termómetro, o centro deve estar a 96–99 °C, mas se o palito ainda trouxer massa, continua a cozer. Se o centro ficar cru, o bolo abate ao arrefecer."
       ],
       [
-        "",
-        "Sprinkle generously with clear coarse sanding sugar before baking. I sprinkle a lot."
+        "Arrefecer",
+        "Deixar 20 minutos na forma e depois levantar pelo papel para uma grelha. Deixar arrefecer até estar morno, mas já não quente."
+      ],
+      "# Cobertura",
+      [
+        "Fazer a cobertura",
+        "Bater o açúcar em pó, o leite, a baunilha e o sal até ficar liso e escorrer da vara em fita, sem ficar aguado."
       ],
       [
-        "Bake at 350°F for 55-90 minutes",
-        "Check the loaf at 45 minutes and tent it loosely with foil if the streusel is browning quickly. Make sure to keep the oven door closed instead of checking frequently."
+        "Cobrir",
+        "Com o bolo morno, deitar a cobertura por cima com generosidade e deixá-la escorrer pelos lados."
       ],
       [
-        "",
-        "Before you take the loaf out Baking time is a guide, not a deadline. Check the center: Insert a skewer or toothpick into the cake in the center, avoiding the streusel layer. Ready to come out: The tester comes out clean or with moist crumbs. No wet batter. Keep baking: Thick, paste-like batter: bake 3-5 minutes more. Wet batter: bake 7-10 minutes more. Then test the center again. The 205-210°F (96-99°C) range is an extra check. Batter on the tester still means keep baking, even at that temperature. A finished temperature of 210°F or even 212°F is perfectly fine. An underbaked center can collapse as the loaf cools."
-      ],
-      [
-        "",
-        "Cool the loaf in the pan for 20 minutes, then use the parchment to lift it onto a wire rack. Let it cool until warm but no longer hot."
-      ],
-      [
-        "Make the glaze",
-        "Whisk the powdered sugar, milk, vanilla bean paste, and salt until completely smooth and the glaze ribbons off the whisk without becoming watery."
-      ],
-      [
-        "",
-        "Spoon or pour the glaze generously over the warm loaf once it no longer feels hot, allowing it to run naturally down the sides."
-      ],
-      [
-        "",
-        "Allow the glaze to set before slicing."
+        "Deixar firmar",
+        "Esperar que a cobertura firme antes de cortar."
       ]
     ],
     "importada": true,
-    "video": "https://www.youtube-nocookie.com/watch?v=yzbuRFmbRic"
+    "video": "https://www.youtube-nocookie.com/watch?v=yzbuRFmbRic",
+    "traduzida": true
   },
   {
     "id": "shepherd-s-pie",
