@@ -1034,3 +1034,7 @@ html.menu-open .site-header .brand__logo--dark { display: none; }
 
 /* Palavra-passe da importação online: só aparece quando é precisa */
 .add-senha[hidden] { display: none; }
+
+/* Quantidades dentro dos passos */
+.step__t .qty { color: var(--ruby); font-weight: 400; white-space: nowrap; }
+#mult-note-steps { margin: 0 0 var(--s3); }

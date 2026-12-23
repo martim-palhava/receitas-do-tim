@@ -35,11 +35,11 @@ window.RECEITAS_IMPORTADAS = [
       "8 g de pasta de baunilha",
       "# Mini marshmallows",
       "120 ml de água (para a gelatina)",
-      "22 g de gelatina em pó sem sabor (3 saquetas)",
+      "22 g de gelatina em pó sem sabor ({3 saqueta|saquetas})",
       "300 g de açúcar",
       "385 g de xarope de milho claro",
       "120 ml de água (para a calda)",
-      "Uma pitada pequena de sal",
+      "1 pitada pequena de sal",
       "5 g de extrato de baunilha",
       "Fécula de batata e açúcar em pó, em partes iguais (ou amido de milho em vez da fécula)"
     ],
@@ -47,11 +47,11 @@ window.RECEITAS_IMPORTADAS = [
       "# Chocolate quente preferido",
       [
         "Aquecer",
-        "Num tacho médio, juntar o leite, as natas, o açúcar, o sal e a baunilha. Aquecer em lume médio, mexendo de vez em quando, até estar bem quente e a fumegar, sem ferver."
+        "Num tacho médio, juntar {840 ml} de leite, {60 ml} de natas, {50 g} de açúcar, {2 g} de sal e {5 g} de baunilha. Aquecer em lume médio, mexendo de vez em quando, até estar bem quente e a fumegar, sem ferver."
       ],
       [
         "Juntar o chocolate",
-        "Tirar do lume e juntar o chocolate picado. Deixar 1–2 minutos e depois bater suavemente até derreter e ficar liso. Se for preciso, voltar a lume brando sempre a bater, até ficar espesso e brilhante. Para ficar mais aveludado, passar a varinha ou um passador fino."
+        "Tirar do lume e juntar {454 g} de chocolate picado. Deixar 1–2 minutos e depois bater suavemente até derreter e ficar liso. Se for preciso, voltar a lume brando sempre a bater, até ficar espesso e brilhante. Para ficar mais aveludado, passar a varinha ou um passador fino."
       ],
       [
         "Servir",
@@ -60,7 +60,7 @@ window.RECEITAS_IMPORTADAS = [
       "# Versão fácil com cacau",
       [
         "Fazer a mistura",
-        "Numa taça grande, bater o cacau, o açúcar em pó, o açúcar mascavado e o sal até não haver grumos."
+        "Numa taça grande, bater {100 g} de cacau, {120 g} de açúcar em pó, {50 g} de açúcar mascavado e {2 g} de sal até não haver grumos."
       ],
       [
         "Guardar",
@@ -73,20 +73,20 @@ window.RECEITAS_IMPORTADAS = [
       "# Chantilly",
       [
         "Bater",
-        "Numa taça grande, bater as natas com uma vara durante 2–3 minutos, até começarem a engrossar. Juntar o açúcar uma colher de cada vez e bater mais 1–2 minutos, até fazer picos suaves. Envolver a baunilha. Se quiseres, pôr num saco de pasteleiro com bico de estrela."
+        "Numa taça grande, bater {480 ml} de natas com uma vara durante 2–3 minutos, até começarem a engrossar. Juntar {38 g} de açúcar, uma colher de cada vez e bater mais 1–2 minutos, até fazer picos suaves. Envolver {8 g} de baunilha. Se quiseres, pôr num saco de pasteleiro com bico de estrela."
       ],
       "# Mini marshmallows | De véspera",
       [
         "Hidratar a gelatina",
-        "Na taça da batedeira, misturar a água com a gelatina e deixar repousar enquanto se faz a calda."
+        "Na taça da batedeira, misturar {120 ml} de água com {22 g} de gelatina e deixar repousar enquanto se faz a calda."
       ],
       [
         "Fazer a calda",
-        "Num tacho pequeno, juntar o açúcar, o xarope de milho, o sal e a água, e mexer. Levar a lume médio até ferver e cozer até chegar aos 116 °C. Tirar logo do lume."
+        "Num tacho pequeno, juntar {300 g} de açúcar, {385 g} de xarope de milho, {1 pitada|pitadas} de sal e {120 ml} de água, e mexer. Levar a lume médio até ferver e cozer até chegar aos 116 °C. Tirar logo do lume."
       ],
       [
         "Bater",
-        "Com a vara, bater a gelatina em velocidade baixa e ir deitando a calda devagar pela parede da taça, aumentando até ao máximo. Bater 5 minutos, até ficar espesso, branco e cremoso. Baixar a velocidade e juntar a baunilha."
+        "Com a vara, bater a gelatina em velocidade baixa e ir deitando a calda devagar pela parede da taça, aumentando até ao máximo. Bater 5 minutos, até ficar espesso, branco e cremoso. Baixar a velocidade e juntar {5 g} de baunilha."
       ],
       [
         "Formar e secar",
@@ -139,7 +139,7 @@ window.RECEITAS_IMPORTADAS = [
       "275 g de açúcar em pó, peneirado",
       "15 g de sumo de limão",
       "45 g de leite",
-      "Uma pitada de sal fino"
+      "1 pitada de sal fino"
     ],
     "passos": [
       "# Preparar",
@@ -150,20 +150,20 @@ window.RECEITAS_IMPORTADAS = [
       "# Streusel",
       [
         "Fazer o streusel",
-        "Numa taça média, misturar a farinha, o açúcar e o sal. Juntar a manteiga fria e a baunilha e esfregar com as pontas dos dedos até ficarem migalhas finas e alguns pedaços grandes. Guardar no frigorífico enquanto se faz a massa."
+        "Numa taça média, misturar {115 g} de farinha, {80 g} de açúcar e {½ c. chá} de sal. Juntar {85 g} de manteiga fria e {½ c. chá} de baunilha e esfregar com as pontas dos dedos até ficarem migalhas finas e alguns pedaços grandes. Guardar no frigorífico enquanto se faz a massa."
       ],
       "# Massa",
       [
         "Açúcar com limão",
-        "Numa taça grande, juntar o açúcar e a raspa de limão e esfregar com os dedos até o açúcar ficar perfumado e ligeiramente húmido."
+        "Numa taça grande, juntar {220 g} de açúcar e {2 c. sopa} de raspa de limão e esfregar com os dedos até o açúcar ficar perfumado e ligeiramente húmido."
       ],
       [
         "Misturar os líquidos",
-        "Juntar o óleo, o iogurte, a baunilha, o extrato e o sumo de limão e o leite, e bater até ficar liso. Para a versão com papoila, juntar agora as sementes."
+        "Juntar {117 g} de óleo, {170 g} de iogurte, {1 c. sopa} de baunilha, {½ c. chá} de extrato de limão, {2 c. sopa} de sumo de limão e {108 g} de leite, e bater até ficar liso. Para a versão com papoila, juntar agora {2 c. sopa} de sementes."
       ],
       [
         "Juntar os secos",
-        "Peneirar por cima a farinha, o amido, o fermento, o bicarbonato, o sal e a noz-moscada. Bater só até não haver farinha à vista, sem mexer demais."
+        "Peneirar por cima {253 g} de farinha, {15 g} de amido, {1 ¾ c. chá} de fermento, {¼ c. chá} de bicarbonato, {¾ c. chá} de sal e {¼ c. chá} de noz-moscada. Bater só até não haver farinha à vista, sem mexer demais."
       ],
       [
         "Primeira camada",
@@ -193,7 +193,7 @@ window.RECEITAS_IMPORTADAS = [
       "# Cobertura",
       [
         "Fazer a cobertura",
-        "Bater o açúcar em pó, o sumo de limão, os 45 g de leite e o sal até ficar liso. Juntar mais leite, uma colher de chá de cada vez, até a cobertura escorrer da vara em fita, sem ficar aguada."
+        "Bater {275 g} de açúcar em pó, {15 g} de sumo de limão, {45 g} de leite e {1 pitada|pitadas} de sal até ficar liso. Juntar mais leite, uma colher de chá de cada vez, até a cobertura escorrer da vara em fita, sem ficar aguada."
       ],
       [
         "Cobrir",
@@ -247,7 +247,7 @@ window.RECEITAS_IMPORTADAS = [
       "250 g de açúcar em pó, peneirado",
       "60 g de leite",
       "1 c. chá de pasta de baunilha",
-      "Uma pitada de sal fino"
+      "1 pitada de sal fino"
     ],
     "passos": [
       "# Preparar",
@@ -258,16 +258,16 @@ window.RECEITAS_IMPORTADAS = [
       "# Streusel",
       [
         "Fazer o streusel",
-        "Numa taça média, misturar a farinha, o açúcar e o sal. Juntar a manteiga fria e a baunilha e esfregar com as pontas dos dedos até ficarem migalhas finas e alguns pedaços grandes. Guardar no frigorífico enquanto se faz a massa."
+        "Numa taça média, misturar {115 g} de farinha, {80 g} de açúcar e {½ c. chá} de sal. Juntar {85 g} de manteiga fria e {½ c. chá} de baunilha e esfregar com as pontas dos dedos até ficarem migalhas finas e alguns pedaços grandes. Guardar no frigorífico enquanto se faz a massa."
       ],
       "# Massa",
       [
         "Misturar os líquidos",
-        "Numa taça grande, bater os dois açúcares, o óleo, o iogurte, a baunilha, o leite e o vinagre até ficar liso."
+        "Numa taça grande, bater {150 g} de açúcar, {70 g} de açúcar mascavado claro, {120 g} de óleo, {200 g} de iogurte, {1 c. sopa} de baunilha, {135 g} de leite e {½ c. chá} de vinagre até ficar liso."
       ],
       [
         "Juntar os secos",
-        "Juntar a farinha, o amido, o fermento, o bicarbonato, o sal e a noz-moscada. Bater só até ligar, sem mexer demais."
+        "Juntar {260 g} de farinha, {15 g} de amido, {1 ¾ c. chá} de fermento, {¼ c. chá} de bicarbonato, {¾ c. chá} de sal e {¼ c. chá} de noz-moscada. Bater só até ligar, sem mexer demais."
       ],
       [
         "Primeira camada",
@@ -297,7 +297,7 @@ window.RECEITAS_IMPORTADAS = [
       "# Cobertura",
       [
         "Fazer a cobertura",
-        "Bater o açúcar em pó, o leite, a baunilha e o sal até ficar liso e escorrer da vara em fita, sem ficar aguado."
+        "Bater {250 g} de açúcar em pó, {60 g} de leite, {1 c. chá} de baunilha e {1 pitada|pitadas} de sal até ficar liso e escorrer da vara em fita, sem ficar aguado."
       ],
       [
         "Cobrir",
@@ -332,10 +332,10 @@ window.RECEITAS_IMPORTADAS = [
       "1 tablespoon olive oil",
       "1 small onion, diced",
       "10 ounce package frozen baby peas, defrosted",
-      "One pound cooked roast beef",
+      "1 pound cooked roast beef",
       "6 ounces beef gravy",
-      "1 1/2 to 2 cups mashed potatoes",
-      "One - 2 ounce package ready bacon, chopped fine",
+      "1½–2 cups mashed potatoes",
+      "1 package (2 ounces) ready bacon, chopped fine",
       "Kosher salt and freshly ground pepper to taste"
     ],
     "passos": [
@@ -345,11 +345,11 @@ window.RECEITAS_IMPORTADAS = [
       ],
       [
         "",
-        "Heat large skillet on the stove, add oil and onion and cook until softened, then add peas - combine well"
+        "Heat large skillet on the stove, add {1 tablespoon|tablespoons} oil and {1 onion|onions} and cook until softened, then add {10 ounces} peas - combine well"
       ],
       [
         "",
-        "Chop roast beef into a small dice and add to onion mixture with gravy, mix well and heat through"
+        "Chop {1 pound|pounds} roast beef into a small dice and add to onion mixture with {6 ounces} gravy, mix well and heat through"
       ],
       [
         "",
@@ -357,11 +357,11 @@ window.RECEITAS_IMPORTADAS = [
       ],
       [
         "",
-        "Cook bacon briefly (just to crisp slightly) in the pan that the beef came out of"
+        "Cook {1 package|packages} bacon briefly (just to crisp slightly) in the pan that the beef came out of"
       ],
       [
         "",
-        "Add bacon to mashed potatoes - mix well and spoon on top of the beef mixture"
+        "Add bacon to {1½–2 cups} mashed potatoes - mix well and spoon on top of the beef mixture"
       ],
       [
         "",
@@ -387,12 +387,12 @@ window.RECEITAS_IMPORTADAS = [
     "datas": [],
     "ingredientes": [
       "1 lata de milho doce (200 g)",
-      "½ molho de coentros (15 g)",
+      "½ molho de coentros ({15 g})",
       "2 limas",
       "80 g de couve branca",
       "1 c. chá bem cheia de pasta de chipotle",
       "½ abacate maduro",
-      "2 tomates maduros (160 g)",
+      "2 tomates maduros ({160 g})",
       "2 lombos de salmão ou truta com pele, sem escamas nem espinhas (130 g cada)",
       "6 tortilhas de milho pequenas",
       "2 c. sopa de natas ácidas"
@@ -400,19 +400,19 @@ window.RECEITAS_IMPORTADAS = [
     "passos": [
       [
         "Salsa de milho e couve",
-        "Deitar o milho no liquidificador com um pouco do líquido da lata, metade dos coentros, com os pés, e o sumo de 1 lima. Triturar até ficar liso e temperar. Cortar a couve em tiras muito finas e envolver com a pasta de chipotle."
+        "Deitar {1 lata|latas} de milho no liquidificador com um pouco do líquido da lata, metade de {½ molho|molhos} de coentros, com os pés, e o sumo de {1 lima|limas}. Triturar até ficar liso e temperar. Cortar {80 g} de couve em tiras muito finas e envolver com {1 c. chá} bem cheia de pasta de chipotle."
       ],
       [
         "Abacate e tomate",
-        "Ralar fino a casca da outra lima e reservar. Tirar o caroço ao abacate, cortar a polpa em fatias finas e regar com metade do sumo de lima que sobra. Fatiar os tomates e temperar com um pouco de flor de sal."
+        "Ralar fino a casca da lima que sobra ({1 lima|limas}) e reservar. Tirar o caroço a {½ abacate|abacates}, cortar a polpa em fatias finas e regar com metade do sumo de lima que sobra. Fatiar {2 tomate|tomates} e temperar com um pouco de flor de sal."
       ],
       [
         "Salmão",
-        "Aquecer uma frigideira antiaderente grande em lume médio-alto. Cortar cada lombo ao comprido em 3 tiras iguais, temperar com sal e com a raspa de lima. Pôr um fio de azeite na frigideira e fritar o salmão 2 minutos de cada lado, até dourar e ficar cozinhado. Aquecer as tortilhas por cima."
+        "Aquecer uma frigideira antiaderente grande em lume médio-alto. Cortar {2 lombo|lombos} de salmão ao comprido, cada um em 3 tiras iguais, temperar com sal e com a raspa de lima. Pôr um fio de azeite na frigideira e fritar o salmão 2 minutos de cada lado, até dourar e ficar cozinhado. Aquecer {6 tortilha|tortilhas} por cima."
       ],
       [
         "Servir",
-        "Barrar cada tortilha quente com uma colher de salsa de milho e dividir o tomate, o abacate e a couve. Pôr o salmão por cima e terminar com as natas ácidas e o resto dos coentros. Servir com gomos de lima e a salsa que sobrou."
+        "Barrar cada tortilha quente com uma colher de salsa de milho e dividir o tomate, o abacate e a couve. Pôr o salmão por cima e terminar com {2 c. sopa} de natas ácidas e o resto dos coentros. Servir com gomos de lima e a salsa que sobrou."
       ]
     ],
     "importada": true,
@@ -435,7 +435,7 @@ window.RECEITAS_IMPORTADAS = [
     "ingredientes": [
       "150 g de farinha com fermento, e mais para polvilhar",
       "80 g de favas congeladas",
-      "1 tomate maduro (100 g)",
+      "1 tomate maduro ({100 g})",
       "½ dente de alho pequeno",
       "½ c. chá de orégãos secos",
       "½ malagueta vermelha fresca",
@@ -447,15 +447,15 @@ window.RECEITAS_IMPORTADAS = [
     "passos": [
       [
         "Massa",
-        "Ferver água na chaleira. Pôr a farinha numa taça com uma pitada de flor de sal, fazer um buraco no meio e juntar aos poucos 90 ml de água, a mexer com um garfo até ficar difícil de misturar. Juntar com as mãos numa massa, dividir em 4 bolas e deixar descansar um pouco."
+        "Ferver água na chaleira. Pôr {150 g} de farinha numa taça com uma pitada de flor de sal, fazer um buraco no meio e juntar aos poucos {90 ml} de água, a mexer com um garfo até ficar difícil de misturar. Juntar com as mãos numa massa, dividir em {4 bola|bolas} e deixar descansar um pouco."
       ],
       [
         "Favas e molho de tomate",
-        "Cozer as favas 2 minutos em água a ferver e escorrer. Cortar o tomate ao meio e ralá-lo fino pelo lado cortado para uma taça, deitando fora a pele. Ralar o alho para lá e misturar com os orégãos e 1 c. chá de azeite virgem extra; temperar com sal e pimenta. Picar a malagueta e separar as folhas de manjericão."
+        "Cozer {80 g} de favas 2 minutos em água a ferver e escorrer. Cortar {1 tomate|tomates} ao meio e ralar fino pelo lado cortado para uma taça, deitando fora a pele. Ralar {½ dente|dentes} de alho para lá e misturar com {½ c. chá} de orégãos e {1 c. chá} de azeite virgem extra; temperar com sal e pimenta. Picar {½ malagueta|malaguetas} e separar as folhas de {1 raminho|raminhos} de manjericão."
       ],
       [
         "Pasta de favas",
-        "Pôr as favas numa picadora pequena com 1 c. chá de azeite virgem extra. Ralar e reservar a raspa do limão e espremer o sumo para a picadora. Triturar até ficar uma pasta grossa, com um pouco de água se for preciso, e temperar."
+        "Pôr as favas numa picadora pequena com {1 c. chá} de azeite virgem extra. Ralar e reservar a raspa de {½ limão|limões} e espremer o sumo para a picadora. Triturar até ficar uma pasta grossa, com um pouco de água se for preciso, e temperar."
       ],
       [
         "Fritar",
@@ -463,7 +463,7 @@ window.RECEITAS_IMPORTADAS = [
       ],
       [
         "Montar",
-        "Cobrir duas com a pasta de favas, mozzarella rasgada, a raspa de limão, malagueta e manjericão. Nas outras duas, pôr o molho de tomate e ralar o parmesão por cima. Terminar com um fio de azeite virgem extra, se quiseres."
+        "Cobrir metade das pizzas com a pasta de favas, {½ bola|bolas} de mozzarella rasgada, a raspa de limão, malagueta e manjericão. Nas outras, pôr o molho de tomate e ralar {20 g} de parmesão por cima. Terminar com um fio de azeite virgem extra, se quiseres."
       ]
     ],
     "importada": true,
@@ -497,19 +497,19 @@ window.RECEITAS_IMPORTADAS = [
     "passos": [
       [
         "Cebola",
-        "Aquecer o forno a 180 °C. Aquecer o azeite num tacho e juntar a cebola. Cozinhar em lume brando cerca de 20 minutos, até ficar macia e dourada. Juntar a salva, cozinhar mais um ou dois minutos e espalhar num prato para arrefecer."
+        "Aquecer o forno a 180 °C. Aquecer o azeite num tacho e juntar {1 cebola|cebolas} às fatias. Cozinhar em lume brando cerca de 20 minutos, até ficar macia e dourada. Juntar as folhas de {1 raminho|raminhos} de salva, cozinhar mais um ou dois minutos e espalhar num prato para arrefecer."
       ],
       [
         "Recheio",
-        "Com uma faca afiada, abrir a pele das salsichas e tirar a carne. Pôr numa taça com a cebola e a salva já frias e o pão ralado. Ralar bastante noz-moscada e amassar bem com as mãos."
+        "Com uma faca afiada, abrir a pele de {6 salsicha|salsichas} e tirar a carne. Pôr numa taça com a cebola e a salva já frias e {1 mão-cheia|mãos-cheias} de pão ralado. Ralar bastante noz-moscada e amassar bem com as mãos."
       ],
       [
         "Massa",
-        "Numa bancada enfarinhada, estender a massa num retângulo grande com uns 3 mm de espessura e cortar ao comprido em dois retângulos iguais. Enrolar o recheio em forma de chouriço com as mãos e pôr ao longo do centro de cada retângulo."
+        "Numa bancada enfarinhada, estender {250 g} de massa folhada num retângulo grande com uns 3 mm de espessura e cortar ao comprido em dois retângulos iguais. Enrolar o recheio em forma de chouriço com as mãos e pôr ao longo do centro de cada retângulo."
       ],
       [
         "Fechar",
-        "Bater o ovo com o leite e pincelar a massa. Dobrar um dos lados por cima do recheio e pressionar com os dedos ou com a ponta de uma colher para selar."
+        "Bater {1 ovo|ovos} com um pouco de leite e pincelar a massa. Dobrar um dos lados por cima do recheio e pressionar com os dedos ou com a ponta de uma colher para selar."
       ],
       [
         "Forno",
@@ -541,26 +541,26 @@ window.RECEITAS_IMPORTADAS = [
       "2026-12-19"
     ],
     "ingredientes": [
-      "1½ chávena de avelãs torradas, sem pele (cerca de 200 g)",
+      "1½ chávena de avelãs torradas, sem pele (cerca de {200 g})",
       "6 gemas de ovos grandes",
-      "⅔ chávena de açúcar branco (cerca de 135 g)",
-      "3 chávenas de leite gordo (cerca de 720 ml)",
-      "½ chávena de natas para bater (cerca de 120 ml)",
+      "⅔ chávena de açúcar branco (cerca de {135 g})",
+      "3 chávenas de leite gordo (cerca de {720 ml})",
+      "½ chávena de natas para bater (cerca de {120 ml})",
       "1 c. chá de essência de baunilha",
-      "2 a 3 pitadas de sal"
+      "2–3 pitadas de sal"
     ],
     "passos": [
       [
         "Manteiga de avelã",
-        "Na taça mais pequena da picadora, triturar as avelãs até ficar uma manteiga lisa. Raspar as paredes com uma espátula de vez em quando. Reservar."
+        "Na taça mais pequena da picadora, triturar {200 g} de avelãs até ficar uma manteiga lisa. Raspar as paredes com uma espátula de vez em quando. Reservar."
       ],
       [
         "Gemas e açúcar",
-        "Numa taça grande, bater as gemas com o açúcar com uma vara de arames até a mistura ficar clara. Reservar."
+        "Numa taça grande, bater {6 gema|gemas} e {135 g} de açúcar com uma vara de arames até a mistura ficar clara. Reservar."
       ],
       [
         "Aquecer o leite",
-        "Num tacho, juntar o leite, as natas, a baunilha, o sal e a manteiga de avelã. Aquecer em lume médio, a mexer até ficar tudo bem misturado, sem deixar ferver."
+        "Num tacho, juntar {720 ml} de leite, {120 ml} de natas, {1 c. chá} de baunilha, {2–3 pitadas} de sal e a manteiga de avelã. Aquecer em lume médio, a mexer até ficar tudo bem misturado, sem deixar ferver."
       ],
       [
         "Temperar as gemas",
@@ -624,23 +624,23 @@ window.RECEITAS_IMPORTADAS = [
     "passos": [
       [
         "Bacon e pão",
-        "Aquecer o forno a 180 °C. Estender o bacon num tabuleiro forrado. Noutro tabuleiro forrado, ralar 40 g de parmesão e pôr por cima a baguete em fatias de 1 cm. Levar os dois ao forno 12 minutos, até o bacon estalar, o queijo derreter e o pão alourar."
+        "Aquecer o forno a 180 °C. Estender {8 fatia|fatias} de bacon num tabuleiro forrado. Noutro tabuleiro forrado, ralar {40 g} de parmesão e pôr por cima {1 baguete|baguetes} em fatias de 1 cm. Levar os dois ao forno 12 minutos, até o bacon estalar, o queijo derreter e o pão alourar."
       ],
       [
         "Dip",
-        "Entretanto, ralar a casca dos limões e 40 g de parmesão para a picadora e espremer o sumo. Juntar o feijão com o líquido, as anchovas com o azeite, o alho descascado, a mostarda e o molho inglês."
+        "Entretanto, ralar a casca de {2 limão|limões} e {40 g} de parmesão para a picadora e espremer o sumo. Juntar {1 frasco|frascos} de feijão com o líquido, {1 lata|latas} de anchovas com o azeite, {1 dente|dentes} de alho sem casca, {2 c. chá} de mostarda e {2 c. chá} de molho inglês."
       ],
       [
         "Azeite",
-        "Triturar bem e, com a picadora a trabalhar, juntar o azeite em fio até ficar um dip espesso e brilhante. Temperar com sal e pimenta preta."
+        "Triturar bem e, com a picadora a trabalhar, juntar {50 ml} de azeite em fio até ficar um dip espesso e brilhante. Temperar com sal e pimenta preta."
       ],
       [
         "Folhas",
-        "Aparar as alfaces e as endívias e separar as folhas, que servem de colher. Pôr as ervas numa taça com água e gelo."
+        "Aparar {2 alface|alfaces} e {2 endívia|endívias} e separar as folhas, que servem de colher. Pôr {30 g} de ervas numa taça com água e gelo."
       ],
       [
         "Servir",
-        "Espalhar o dip numa travessa e espetar as fatias de baguete e as folhas. Esfarelar o bacon por cima, escorrer as ervas e espalhá-las, e acabar com o resto do parmesão ralado e um fio de azeite."
+        "Espalhar o dip numa travessa e espetar as fatias de baguete e as folhas. Esfarelar o bacon por cima, escorrer as ervas e espalhá-las, e acabar com o resto do parmesão ({20 g}) ralado e um fio de azeite."
       ]
     ],
     "importada": true,
@@ -681,19 +681,19 @@ window.RECEITAS_IMPORTADAS = [
       ],
       [
         "Chocolate",
-        "Partir o chocolate em pedaços pequenos para uma taça resistente ao calor e juntar a manteiga. Derreter em banho-maria, sem a taça tocar na água, a mexer até ficar liso. Tirar do lume e deixar arrefecer."
+        "Partir {200 g} de chocolate em pedaços pequenos para uma taça resistente ao calor e juntar {115 g} de manteiga. Derreter em banho-maria, sem a taça tocar na água, a mexer até ficar liso. Tirar do lume e deixar arrefecer."
       ],
       [
         "Açúcar e ovos",
-        "Noutra taça, juntar os dois açúcares e acrescentar os ovos um a um, a bater com a vara de arames."
+        "Noutra taça, juntar {200 g} de açúcar branco e {100 g} de açúcar mascavado e acrescentar {3 ovo|ovos}, um a um, a bater com a vara de arames."
       ],
       [
         "Juntar",
-        "Quando estiver um pouco cremoso, juntar o sal, a baunilha e o chocolate já morno. Misturar bem: a massa fica espessa."
+        "Quando estiver um pouco cremoso, juntar {¼ c. chá} de sal, {1 c. chá} de baunilha e o chocolate já morno. Misturar bem: a massa fica espessa."
       ],
       [
         "Farinha e cacau",
-        "Peneirar a farinha e o cacau para a taça e envolver com uma espátula, com cuidado."
+        "Peneirar {65 g} de farinha e {25 g} de cacau para a taça e envolver com uma espátula, com cuidado."
       ],
       [
         "Forno",

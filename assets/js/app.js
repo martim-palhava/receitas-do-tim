@@ -96,8 +96,8 @@
   function ingrRow(x) {
     const m = String(x).match(QTY);
     return m
-      ? `<li class="ingr"><span class="ingr__qty tnum" data-q="${esc(m[1])}">${esc(m[1])}</span><span class="ingr__name">${esc(m[2])}</span></li>`
-      : `<li class="ingr"><span class="ingr__qty"></span><span class="ingr__name">${esc(x)}</span></li>`;
+      ? `<li class="ingr"><span class="ingr__qty tnum" data-q="${esc(m[1])}">${esc(m[1])}</span><span class="ingr__name">${withQty(m[2])}</span></li>`
+      : `<li class="ingr"><span class="ingr__qty"></span><span class="ingr__name">${withQty(x)}</span></li>`;
   }
   /* Multiplicar quantidades (½, ×2, ×3) */
   const FR = { '½': .5, '¼': .25, '¾': .75, '⅓': 1 / 3, '⅔': 2 / 3, '⅛': .125, '⅜': .375, '⅝': .625, '⅞': .875, '⅙': 1 / 6 };
@@ -116,6 +116,13 @@
   }
   const scaleQty = (q, k) => (k === 1 ? q : q.replace(/(?:\d+\s)?\d+\/\d+|\d+(?:[.,]\d+)?(?:\s?[½¼¾⅓⅔⅛⅜⅝⅞⅙])?|[½¼¾⅓⅔⅛⅜⅝⅞⅙]/g, (t) => { const v = parseNum(t); return v == null ? t : fmtNum(v * k); }));
 
+  /* Quantidades dentro do texto: {113 g} ou {2 ovo|ovos} (singular|plural). Mudam com ½, ×2 e ×3. */
+  const qtyText = (q, k) => scaleQty(q, k).replace(/(\S+)\|(\S+)/, (_, um, varios) => {
+    const n = q.match(/^[\d.,/\s½¼¾⅓⅔⅛⅜⅝⅞⅙]+/);
+    return ((n && parseNum(n[0].trim())) || 0) * k < 2 ? um : varios;
+  });
+  const withQty = (str) => esc(str).replace(/\{([^{}]+)\}/g, (_, q) => `<span class="qty tnum" data-q="${q}">${qtyText(q, 1)}</span>`);
+
   /* Lembrete: a parte antes dos dois pontos em destaque */
   function memoText(t) {
     const str = String(t).trim(); const i = str.indexOf(':');
@@ -123,7 +130,8 @@
     return `<p><strong>${esc(str)}</strong></p>`;
   }
 
-  /* Passos: '# Parte' ou '# Parte | nota' abre uma parte da receita (ex.: toffee, massa, forno).
+  /* Passos: as quantidades vão entre chavetas, por ex. 'Juntar {100 g} de açúcar'.
+     '# Parte' ou '# Parte | nota' abre uma parte da receita (ex.: toffee, massa, forno).
      A numeração recomeça em cada parte; o índice guardado conta só os passos. */
   function stepsHtml(passos, feitos) {
     let i = 0; let n = 0;
@@ -135,7 +143,7 @@
       }
       const [t, d] = p; const k = i++; n += 1;
       return `<li class="step${feitos.has(k) ? ' is-done' : ''}">
-                <label><span class="step__n">${n}</span><span class="step__t">${t ? `<strong>${esc(t)}</strong>` : ''}<span>${esc(d)}</span></span>
+                <label><span class="step__n">${n}</span><span class="step__t">${t ? `<strong>${esc(t)}</strong>` : ''}<span>${withQty(d)}</span></span>
                 <input type="checkbox" data-step="${k}" ${feitos.has(k) ? 'checked' : ''}><span class="check__box">${CHECK}</span></label></li>`;
     }).join('');
   }
@@ -322,6 +330,7 @@
           <aside class="r-ingr"><div class="r-ingr__head"><div><h2>Ingredientes</h2><p class="label">${nIngr} ingredientes</p></div><div class="mult" role="group" aria-label="Quantidade da receita">${[.5, 1, 2, 3].map((k) => `<button type="button" data-k="${k}" aria-pressed="${k === 1}"${k === .5 ? ' aria-label="Metade"' : ''}>${k === .5 ? '½' : `×${k}`}</button>`).join('')}</div></div><p class="mult__note" id="mult-note" hidden></p><ul>${r.ingredientes.map((x) => (x.startsWith('# ') ? `<li class="r-ingr__group">${esc(x.slice(2))}</li>` : ingrRow(x))).join('')}</ul></aside>
           <div class="r-steps">
             <div class="r-steps__head"><h2 class="display display--sm">Passo a passo</h2><button class="pill" type="button" id="reset">Recomeçar</button></div>
+            <p class="mult__note" id="mult-note-steps" hidden></p>
             <div class="progress"><i id="progress-bar"></i></div>
             <p class="label" id="progress-label" aria-live="polite"></p>
             <ol id="steps">${stepsHtml(r.passos, passosFeitos)}</ol>
@@ -365,10 +374,12 @@
     $$('.mult button').forEach((b) => b.addEventListener('click', () => {
       const k = +b.dataset.k;
       $$('.mult button').forEach((x) => x.setAttribute('aria-pressed', x === b));
-      $$('[data-q]', root).forEach((el) => { el.textContent = scaleQty(el.dataset.q, k) || '—'; });
-      $$('.r-ingr .ingr__qty', root).forEach((el) => el.classList.toggle('is-scaled', k !== 1));
+      $$('[data-q]', root).forEach((el) => { el.textContent = qtyText(el.dataset.q, k) || '—'; });
+      $$('.ingr__qty, .qty', root).forEach((el) => el.classList.toggle('is-scaled', k !== 1));
+      const quanto = { 0.5: 'Quantidades a metade', 2: 'Quantidades a dobrar', 3: 'Quantidades a triplicar' }[k];
       const note = $('#mult-note'); note.hidden = k === 1;
-      note.textContent = k === 1 ? '' : `${k === .5 ? 'Quantidades a metade' : `Quantidades a ${k === 2 ? 'dobrar' : 'triplicar'}`}. Os tempos e os passos ficam como estão.`;
+      note.textContent = k === 1 ? '' : `${quanto}, também nos passos. Os tempos e as temperaturas ficam como estão.`;
+      const note2 = $('#mult-note-steps'); note2.hidden = k === 1; note2.textContent = k === 1 ? '' : `${quanto}.`;
     }));
 
     // passos
