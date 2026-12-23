@@ -2,132 +2,90 @@
 window.RECEITAS_IMPORTADAS = [
   {
     "id": "palitos-la-reine-caseiros",
-    "nome": "Palitos La Reine Caseiros",
+    "nome": "Palitos La Reine caseiros",
     "estado": "quero",
-    "categoria": "Bolachas & Biscoitos",
+    "categoria": "Bolachas",
     "tempo": "30 min",
-    "porcoes": "",
+    "porcoes": "≈ 30 palitos",
     "guardada": "2026-12-23",
     "fonte": "Clara de Sousa",
     "link": "https://claradesousa.pt/receita/palitos-la-reine-caseiros/",
-    "foto": "https://claradesousa.pt/wp-content/uploads/2018/09/A-IMG_0769DESTAQUE.jpg",
+    "foto": "https://claradesousa.pt/wp-content/uploads/2018/09/B-IMG_0755PRINCIPAL.jpg",
     "galeria": [],
     "lembretes": [],
     "datas": [],
     "ingredientes": [
-      "4 ovos L",
+      "4 ovos L, à temperatura ambiente",
       "150 g de açúcar",
-      "150 g de farinha T55 c/ fermento (farinha para bolos)",
-      "Pitada de sal grosso",
-      "Açúcar em pó q.b."
+      "150 g de farinha T55 com fermento (para bolos)",
+      "1 pitada de sal grosso",
+      "Açúcar em pó q.b., para polvilhar"
     ],
     "passos": [
+      "# Massa",
       [
-        "",
-        "Bata as claras, à temperatura ambiente, e quando começarem a espumar junte umas pedrinhas de sal."
+        "Preparar",
+        "Aquecer o forno a 180 °C e forrar os tabuleiros com papel vegetal, sem untar. Separar as claras e as gemas de {4 ovo|ovos}."
       ],
       [
-        "",
-        "Quando atingirem picos suaves comece a juntar o açúcar a pouco e pouco até ficar com picos robustos e brilhantes, como um merengue."
+        "Bater as claras",
+        "Bater as claras e, quando começarem a espumar, juntar {1 pitada|pitadas} de sal grosso."
       ],
       [
-        "",
-        "Junte as gemas e bata por 5 segundos só para as partir."
+        "Juntar o açúcar",
+        "Com picos suaves, juntar {150 g} de açúcar a pouco e pouco, sempre a bater, até ficar com picos firmes e brilhantes, como um merengue."
       ],
       [
-        "",
-        "Junte metade da farinha peneirada, e envolva delicadamente, à mão, com movimentos circulares de baixo para cima. Repita o processo com a restante farinha. A textura deve ser firme, mas fofa. (A massa não deve ser batida, deve-se apenas envolver a farinha até esta ser absorvida)."
+        "Gemas",
+        "Juntar as gemas e bater só 5 segundos, para as partir."
       ],
       [
-        "",
-        "Coloque a massa num saco de pasteleiro e faça um corte largo na ponta – se usar bico use um liso com cerca 1 centímetro de diâmetro ou um pouco mais se quiser palitos maiores."
+        "Farinha",
+        "Peneirar {150 g} de farinha e juntar em duas vezes, a envolver à mão, com cuidado, de baixo para cima. Não bater: a massa deve ficar firme, mas fofa."
+      ],
+      "# Moldar e cozer",
+      [
+        "Fazer os palitos",
+        "Pôr a massa num saco de pasteleiro com bico liso de 1 cm e fazer palitos com cerca de 10 cm. Deixar espaço entre eles, porque crescem no forno."
       ],
       [
-        "",
-        "Faça os palitos, com cerca de 10 cm de comprimento, sobre papel vegetal não untado – mantenha-os um pouco afastados uns dos outros, já que irão crescer no forno."
+        "Polvilhar duas vezes",
+        "Polvilhar logo com bastante açúcar em pó, esperar 1 minuto e polvilhar outra vez."
       ],
       [
-        "Polvilhe-os imediatamente e generosamente com açúcar em pó",
-        "Espere um minuto e polvilhe-os de novo com açúcar em pó."
+        "Cozer 12–15 min",
+        "Levar ao forno a 180 °C até ficarem só levemente dourados."
       ],
       [
-        "",
-        "Leve a forno pré-aquecido a 180ºC durante 12 a 15 minutos, ou até que fiquem levemente dourados à superfície. Levemente. Depois de retirá-los do forno deixe-os arrefecer. Depois de frios descole-os do papel com a ajuda de uma espátula de metal."
+        "Arrefecer",
+        "Deixar arrefecer por completo e só depois descolar do papel com uma espátula de metal."
+      ],
+      "# Base para charlotte | Opcional, em vez dos palitos",
+      [
+        "Medir e desenhar",
+        "Medir a volta e a altura do aro de uma forma de fundo amovível. Em papel vegetal, desenhar o círculo da base e duas tiras com a altura do aro que, juntas, deem a volta toda. Para uma forma de 20–22 cm, são duas tiras de cerca de 37 × 6 cm."
       ],
       [
-        "",
-        "Massa dos palitos la reine"
+        "Fazer a base e as tiras",
+        "Virar o papel, com o lápis para baixo. Com a mesma massa, fazer a base em caracol, do centro para fora, e as tiras com palitos lado a lado, a 1–2 mm uns dos outros. Unem-se no forno. Polvilhar com açúcar em pó."
       ],
       [
-        "",
-        "Açúcar em pó q.b."
+        "Cozer",
+        "A 180 °C: 10 minutos para as tiras e 12–15 minutos para a base, até alourarem de leve. Deixar arrefecer um pouco."
       ],
       [
-        "",
-        "Forma redonda de fundo amovível"
+        "Montar a base",
+        "Descolar a base do papel com uma espátula, mas deixá-la em cima dele. Pousar os dois no fundo da forma e encaixar o aro, a prender o papel."
       ],
       [
-        "",
-        "Saco de pasteleiro com bico liso de 1 cm"
-      ],
-      [
-        "",
-        "Papel vegetal"
-      ],
-      [
-        "",
-        "Lápis"
-      ],
-      [
-        "",
-        "Régua"
-      ],
-      [
-        "",
-        "Meça a circunferência do aro da forma, para saber qual o comprimento da tira de biscoito de que necessita. Meça a altura do aro da forma, para saber a altura de que necessita."
-      ],
-      [
-        "",
-        "Coloque a base da forma sobre uma folha de papel vegetal e desenhe o círculo. Assinale o centro do círculo."
-      ],
-      [
-        "",
-        "Sobre outra folha de papel vegetal, desenhe duas linhas paralelas, de maneira a que, entre ambas, tenha o tamanho da altura do aro. Para uma forma de 20 ou 22 cm terá de fazer duas tiras de biscoito – a minha circunferência era de 73 cm; o aro de 6cm. Fiz duas tiras com 37cm x 6cm."
-      ],
-      [
-        "",
-        "Coloque as folhas em tabuleiros, com a marcação a lápis virada para baixo, para não ficar em contacto com a massa – se necessário, para ver melhor, coloque um guardanapo branco por baixo."
-      ],
-      [
-        "",
-        "Com a massa no saco de pasteleiro, munido com um bico redondo liso de 1 cm de diâmetro, faça a base, em caracol, partindo do centro para a extremidade."
-      ],
-      [
-        "",
-        "Faça as tiras de biscoito, com a massa lado a lado, separada por 1 a 2 milímetros, respeitando as linhas superior e inferior. Com o calor, a massa irá crescer e unir-se."
-      ],
-      [
-        "",
-        "Leve a forno pré-aquecido a 180ºC durante 10 minutos, para as tiras, e 12 a 15 minutos, para a base, ou até que a massa fique levemente dourada. Retire do forno e deixe arrefecer ligeiramente."
-      ],
-      [
-        "",
-        "Com a ajuda de uma espátula, descole a base redonda de biscoito do papel vegetal – para ser mais fácil na hora de desenformar a charlotte – mas mantenha o papel. Coloque o papel e a base de biscoito sobre a base de metal da forma. Encaixe o aro, prendendo o papel."
-      ],
-      [
-        "",
-        "Também com a espátula, descole as tiras de biscoito do papel vegetal, corte um dos lados do comprimento a direito, retirando as partes curvas, para que as tiras assentem bem sobre a base de biscoito."
-      ],
-      [
-        "",
-        "Coloque-as na forma, com a parte ondulada virada para fora e bem encostadas ao aro, ajustando bem as ligações entre as duas tiras. Pode ter de retirar um ou dois biscoitos da tira para encaixar na perfeição."
-      ],
-      [
-        "",
-        "Está pronta a rechear."
+        "Montar as tiras",
+        "Descolar as tiras e cortar a direito um dos lados compridos, para assentarem bem. Encostá-las ao aro, com o lado ondulado para fora, e tirar um ou dois palitos se for preciso para encaixar. Está pronta a rechear."
       ]
     ],
-    "importada": true
+    "importada": true,
+    "forno": "180 °C",
+    "video": "https://www.youtube.com/watch?v=j1Y4w9T2A_8",
+    "traduzida": true
   },
   {
     "id": "the-best-hot-chocolate-ever-2-ways",
